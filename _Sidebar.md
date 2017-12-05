@@ -2,7 +2,7 @@
 
 [Console I/O](https://github.com/dschmenk/PLASMA/wiki/Console-I-O)
 
-File I/O
+[File I/O](https://github.com/dschmenk/PLASMA/wiki/File-I-O)
 
 TCP/IP
 
