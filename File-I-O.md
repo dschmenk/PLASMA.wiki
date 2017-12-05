@@ -12,13 +12,13 @@ import fileio
     // Memory alocate bitmap
     const MEMTABL = $BF58
     //
-    // ProDOS error codes
+    // File I/O error codes
     //
-    const PRODOS_ERR_OK            = $00
-    const PRODOS_ERR_BAD_CALL_NUM  = $01
-    const PRODOS_ERR_BAD_PARAM_CNT = $04
-    const PRODOS_ERR_INT_TBL_FULL  = $25
-    const PRODOS_ERR_IO            = $27
+    const FILE_ERR_OK            = $00
+    const FILE_ERR_BAD_CALL_NUM  = $01
+    const FILE_ERR_BAD_PARAM_CNT = $04
+    const FILE_ERR_INT_TBL_FULL  = $25
+    const FILE_ERR_IO            = $27
     //
     // System I/O buffer for PLASMA. Used when loading modules, free otherwise
     //
