@@ -19,7 +19,7 @@ end
 word conio
 end
 ```
-## The API
+## The API:
 ```
 conio:keypressed()
 conio:home()
