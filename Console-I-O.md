@@ -19,4 +19,15 @@ end
 word conio
 end
 ```
-
+## The API
+```
+conio:keypressed()
+conio:home()
+conio:gotoxy(x, y)
+conio:viewport(left, top, width, height)
+conio:texttype(type)
+conio:textmode(columns)
+conio:grmode(mix)
+conio:grcolor(color)
+conio:grplot(x, y)
+```
