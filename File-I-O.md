@@ -1,6 +1,5 @@
 A library to interface to either SOS on the Apple /// or ProDOS on the Apple II:
 ```
-import fileio
     //
     // Useful ProDOS values
     //
@@ -21,6 +20,7 @@ import fileio
     const FILE_ERR_IO            = $27
     //
     // File info struc
+    //
     struc t_fileinfo
         byte file_access
         byte file_type
@@ -32,29 +32,6 @@ import fileio
         word create_date
         word create_time
     end
-    //
-    // File functions
-    //
-    struc t_fileio
-        word getpfx
-        word setpfx
-        word getfileinfo
-        word open
-        word close
-        word read
-        word write
-        word create
-        word destroy
-        word newline
-        word readblock
-        word writeblock
-    end
-    word fileio
-    //
-    // Globally accessible error code
-    //
-    byte perr
-end
 ```
 ## The API:
 ```
