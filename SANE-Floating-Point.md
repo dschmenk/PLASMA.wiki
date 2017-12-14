@@ -133,7 +133,6 @@ predef str2ext(str, ext)#1
 // Convert extended FP to string using , return string
 //
 predef ext2str(ext, str, intdigits, fracdigits, format)#1
-
 ```
 ## SANE Low-Level Library
 ```
