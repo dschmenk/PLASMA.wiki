@@ -1,5 +1,6 @@
-Apple created a floating point library called SANE: [Standard Apple Numeric Environment](https://archive.org/download/Apple_Numerics_Manual/Apple_Numerics_Manual.pdf). These libraries provide a low-level, direct interface and a high level, RPN stack machine based interface to the SANE library. A string conversion library provides formatting for output and input of floating point values.
+Apple created a floating point library called SANE: [Standard Apple Numeric Environment](https://archive.org/download/Apple_Numerics_Manual/Apple_Numerics_Manual.pdf). 
 # fpstr.plh
+A string conversion library provides formatting for output and input of floating point values.
 ## SANE String Values:
 ```
 //
@@ -22,6 +23,7 @@ str2ext(str, ext)
 ext2str(ext, str, intdigits, fracdigits, format)
 ```
 # fpu.plh
+A high level, RPN stack based interface to the SANE library.
 ## SANE High-Level Floating-Point Unit Values:
 ```
 //
@@ -140,6 +142,7 @@ fpu:annuityXY
 fpu:randNum
 ```
 # sane.plh
+The low-level, direct interface to the SANE library.
 ## SANE Low-Level Values:
 ```
 //-----------------------------------------------------------
