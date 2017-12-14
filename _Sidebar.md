@@ -34,7 +34,7 @@ ROGUE
 
 [Chat Client](https://github.com/dschmenk/PLASMA/wiki/Chat-Client-Server)
 
-MockingBoard/Speaker Music
+[MockingBoard/Speaker Music](https://github.com/dschmenk/PLASMA/wiki/Music-Sequencer)
 
 Gameport SPI
 
