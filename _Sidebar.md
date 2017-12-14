@@ -19,7 +19,7 @@
 
 [Hello World](https://github.com/dschmenk/PLASMA/wiki/Hello-World)
 
-Rod's LoRes Colors
+[Rod's LoRes Colors](https://github.com/dschmenk/PLASMA/wiki/Rod's-Colors)
 
 Double LoRes
 
