@@ -1,5 +1,3 @@
-# [Tutorial](https://github.com/dschmenk/PLASMA#tutorial)
-# [Reference](https://github.com/dschmenk/PLASMA#reference)
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
 
@@ -39,5 +37,7 @@ MockingBoard/Speaker Music
 
 Gameport SPI
 
+# [Tutorial](https://github.com/dschmenk/PLASMA#tutorial)
+# [Reference](https://github.com/dschmenk/PLASMA#reference)
 # [Implementation](https://github.com/dschmenk/PLASMA#implementation)
 # [Links](https://github.com/dschmenk/PLASMA#links)
