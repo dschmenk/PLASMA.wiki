@@ -32,10 +32,6 @@ const resxhgr2    = $0080
 //
 const modkeep     = $2000
 const modinitkeep = $4000
-//
-// System vars
-//
-word sysvars
 ```
 ### The Exported Functions:
 ```
