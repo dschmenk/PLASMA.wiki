@@ -21,9 +21,9 @@
 
 [Rod's LoRes Colors](https://github.com/dschmenk/PLASMA/wiki/Rod's-Colors)
 
-[Double LoRes](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Test)
+[Double LoRes Test](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Test)
 
-[HiRes](https://github.com/dschmenk/PLASMA/wiki/Hi-Res-Test)
+[HiRes Test](https://github.com/dschmenk/PLASMA/wiki/Hi-Res-Test)
 
 ROGUE
 
