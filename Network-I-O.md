@@ -13,5 +13,4 @@ inet:closeTCP(chan)
 inet:resolveIP(namestr, ipaddr)
 inet:setCallback(chan, callback)
 inet:setParam(chan, param)
-end
 ```
