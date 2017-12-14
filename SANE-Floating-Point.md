@@ -40,7 +40,7 @@ const FPUNORM    = $0000    //  0: normal
 const FPUDENORM  = $0001    //  1: denormal
 const FPUNEG     = $8000
 ```
-## SANE High-Level Floating-Point Unit API
+## SANE High-Level Floating-Point Unit FP6502 API
 ```
 fpu:reset
 fpu:getEnv
@@ -94,6 +94,9 @@ fpu:truncX
 fpu:roundX
 fpu:sqrtX
 fpu:squareX
+```
+## SANE High-Level Floating-Point Unit ELEMS API
+```
 fpu:cosX
 fpu:sinX
 fpu:tanX
@@ -264,17 +267,17 @@ struc t_bigint
     byte[8] l_int
 end
 ```
-## The Low-Level API:
+## The Low-Level FP6502 API:
 ```
-//
-// SANE PLASMA interface
-//
 sane:fpInit()
 sane:fpHalt
 sane:fpOp0
 sane:fpOp1
 sane:fpOp2
 sane:fpOp3
+```
+## The Low-Level ELEMS API:
+```
 sane:elOp1
 sane:elOp2
 sane:elOp3
