@@ -1,7 +1,7 @@
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
 
-[Args]()
+[Args](https://github.com/dschmenk/PLASMA/wiki/Command-Line-Arguments-Parsing)
 
 [Console I/O](https://github.com/dschmenk/PLASMA/wiki/Console-I-O)
 
