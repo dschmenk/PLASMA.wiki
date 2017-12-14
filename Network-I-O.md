@@ -1,4 +1,3 @@
-## iNet Library
 The `inet:initIP()` must be called before any other functions can be called. The ethernet drive will be dynamically loaded at this time.
 ## The API:
 ```
