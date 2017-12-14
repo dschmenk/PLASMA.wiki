@@ -1,3 +1,5 @@
+# [Tutorial](https://github.com/dschmenk/PLASMA#tutorial)
+# [Reference](https://github.com/dschmenk/PLASMA#reference)
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
 
