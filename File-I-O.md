@@ -1,5 +1,5 @@
-A library to interface to either SOS on the Apple /// or ProDOS on the Apple II:
 # fileio.plh
+A library to interface to either SOS on the Apple /// or ProDOS on the Apple II:
 ## The File I/O Values:
 ```
 //
