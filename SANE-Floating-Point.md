@@ -128,11 +128,11 @@ const FPSTR_EXP   = 4 // Force exponential format
 //
 // Parse string into decrecord, return SANE conversion output
 //
-def str2ext(str, ext)
+str2ext(str, ext)
 //
 // Convert extended FP to string using , return string
 //
-def ext2str(ext, str, intdigits, fracdigits, format)
+ext2str(ext, str, intdigits, fracdigits, format)
 ```
 ## SANE Low-Level Library
 ```
