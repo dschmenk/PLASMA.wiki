@@ -1,5 +1,6 @@
 The baseline CMD system library. It contains some useful functions for machine identification, basic console I/O, rudimentary memory management, and useful math operations.
-## Command System Library:
+# cmdsys.plh
+## Command System Values:
 ```
 const MACHID_CLOCK = $01
 const MACHID_80COL = $02
