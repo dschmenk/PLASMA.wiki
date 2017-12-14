@@ -1,4 +1,4 @@
-Apple created a floating point library called SANE: Standard Apple Numeric Environment. These libraries provide a low-level, direct interface and a high level, RPN stack machine based interface to the SANE library.
+Apple created a floating point library called SANE: Standard Apple Numeric Environment. These libraries provide a low-level, direct interface and a high level, RPN stack machine based interface to the SANE library. A string conversion library provides formatting for output and input of floating point values.
 ## SANE High-Level Floating-Point Unit Library
 ```
 //
