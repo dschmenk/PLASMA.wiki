@@ -8,6 +8,6 @@ libAPI:someFunc()
 ```
 If the function doesn't have any parameters, the `()` are still required because the function will be accessed as just a `word` without them. The syntax superficially resembles object oriented language constructs and not by accident. Note that function pointers don't get the same parameter/return values checking that regular function definitions get. The libraries APIs all return one value from every function so there isn't a danger of forgetting to override the return value count. However, the parameter counts aren't verified so you need to beware of getting them correct.
 
-Smaller library APIS will export the individual functions and you will call them just like any other.
+Smaller library APIs will export the individual functions and you will call them just like any other.
 
 In no particular order...
