@@ -11,16 +11,22 @@
 
 # Sample Code:
 
-HTTP Server
+Hello World
 
-Chat Client
-
-LoRes
+Rod's LoRes Colors
 
 Double LoRes
 
 HiRes
 
+ROGUE
+
 RPN Calculator
 
-ROGUE
+HTTP Server
+
+Chat Client
+
+MockingBooard/Speaker Music
+
+Gameport SPI
