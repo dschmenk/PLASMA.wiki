@@ -1,5 +1,6 @@
 Apple created a floating point library called SANE: [Standard Apple Numeric Environment](https://archive.org/download/Apple_Numerics_Manual/Apple_Numerics_Manual.pdf). These libraries provide a low-level, direct interface and a high level, RPN stack machine based interface to the SANE library. A string conversion library provides formatting for output and input of floating point values.
-## SANE String Library
+# fpstr.plh
+## SANE String Values:
 ```
 //
 // String formatting bits
@@ -9,7 +10,7 @@ const FPSTR_FLOAT = 0 // Floating count of fractional digits
 const FPSTR_STRIP = 2 // Strip trailing fractional zeros
 const FPSTR_EXP   = 4 // Force exponential format
 ```
-## SANE String API
+## SANE String API:
 ```
 //
 // Parse string into decrecord, return SANE conversion output
@@ -20,7 +21,8 @@ str2ext(str, ext)
 //
 ext2str(ext, str, intdigits, fracdigits, format)
 ```
-## SANE High-Level Floating-Point Unit Library
+# fpu.plh
+## SANE High-Level Floating-Point Unit Values:
 ```
 //
 // FPU register type
@@ -61,7 +63,7 @@ const FPUNORM    = $0000    //  0: normal
 const FPUDENORM  = $0001    //  1: denormal
 const FPUNEG     = $8000
 ```
-## SANE High-Level Floating-Point Unit FP6502 API
+## SANE High-Level Floating-Point Unit FP6502 API:
 ```
 fpu:reset
 fpu:getEnv
@@ -116,7 +118,7 @@ fpu:roundX
 fpu:sqrtX
 fpu:squareX
 ```
-## SANE High-Level Floating-Point Unit ELEMS API
+## SANE High-Level Floating-Point Unit ELEMS API:
 ```
 fpu:cosX
 fpu:sinX
@@ -137,7 +139,8 @@ fpu:compXY
 fpu:annuityXY
 fpu:randNum
 ```
-## SANE Low-Level Library
+# sane.plh
+## SANE Low-Level Values:
 ```
 //-----------------------------------------------------------
 // Operation code masks.
