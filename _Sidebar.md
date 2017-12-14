@@ -33,6 +33,6 @@ HTTP Server
 
 Chat Client
 
-MockingBooard/Speaker Music
+MockingBoard/Speaker Music
 
 Gameport SPI
