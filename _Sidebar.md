@@ -30,7 +30,7 @@ ROGUE
 
 RPN Calculator
 
-HTTP Server
+[HTTP Server](https://github.com/dschmenk/PLASMA/wiki/HTTP-Server)
 
 Chat Client
 
