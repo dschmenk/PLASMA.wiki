@@ -4,7 +4,7 @@
 
 [File I/O](https://github.com/dschmenk/PLASMA/wiki/File-I-O)
 
-TCP/IP
+[TCP/IP](https://github.com/dschmenk/PLASMA/wiki/Network-I-O)
 
 SANE Floating Point
 
