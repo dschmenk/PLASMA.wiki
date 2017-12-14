@@ -1,5 +1,5 @@
-The Memory Manager Library provides a handle based memory manager with backing store. It automatically searches for the best backing store device: RAM disk, then hard disk, then floppy disk.
 # memmgr.plh
+The Memory Manager Library provides a handle based memory manager with backing store. It automatically searches for the best backing store device: RAM disk, then hard disk, then floppy disk.
 ## The Memory Manager Values:
 ```
 //
