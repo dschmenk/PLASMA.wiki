@@ -2,9 +2,28 @@ The game port libraries are used when connecting an Arduino to the game port con
 [schmenk.is-a-geek.com](http://schmenk.is-a-geek.com/wordpress/?p=233)
 [Arduino Apple Slave](https://github.com/dschmenk/Arduino/tree/master/AppleSlave)
 
-The connection is made by bit-banging an SPI like protocol between the Apple II and Arduino. A wiring style library allows for controlling the I/O pins on the Arduino:
-# wiring.pla
-## The Wiring Library:
+The connection is made by bit-banging an SPI like protocol between the Apple II and Arduino.
+The SPI protocol as managed through the SPI Low Level interface:
+# spiport.plh
+## The Low-Level SPI Values:
+```
+const SPI_SLAVE_READY = '@'
+const SPI_SLAVE_ERROR = '!'
+const SPI_SLAVE_BUSY  = $FF
+```
+## The Low-Level SPI API:
+```
+spiXferByte(outbyte)
+spiSend(data)
+spiRecv()
+spiWriteBuf(buf, len)
+spiReadBuf(buf, len)
+spiDelay(time)
+spiReady()
+```
+A wiring style library allows for controlling the I/O pins on the Arduino:
+# wireio.plh
+## The Wiring Values:
 ```
 //
 // Wiring constants for Arduino
@@ -30,27 +49,9 @@ const CMDSERAVAIL = 9
 const CMDSERREAD  = 10
 const CMDSERWRITE = 11
 ```
-The SPI protocol as managed through the SPI Low Level interface:
-# spiport.pla
-## The Low-Level SPI Library:
-```
-const SPI_SLAVE_READY = '@'
-const SPI_SLAVE_ERROR = '!'
-const SPI_SLAVE_BUSY  = $FF
-```
-The Low-Level SPI API:
-```
-spiXferByte(outbyte)
-spiSend(data)
-spiRecv()
-spiWriteBuf(buf, len)
-spiReadBuf(buf, len)
-spiDelay(time)
-spiReady()
-```
 If the Arduino has an SD card shield attached, the FAT file system can be accessed from the Apple II through the SD Fat Library:
-# sdfat.pla
-## The SD Fat Library:
+# sdfat.plh
+## The SD Fat Values:
 ```
 //
 // Open flags
