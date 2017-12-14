@@ -6,7 +6,7 @@
 
 [TCP/IP](https://github.com/dschmenk/PLASMA/wiki/Network-I-O)
 
-SANE Floating Point
+[SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
 
 # Sample Code:
 
