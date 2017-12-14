@@ -48,7 +48,7 @@ toupper(c)#1
 call(addr,areg,xreg,yreg,status)#1
 syscall(cmd,params)#1
 heapmark()#1
-heapallocalign(size, pow2, freeaddr)
+heapallocalign(size, pow2, freeaddr)#1
 heapalloc(size)#1
 heaprelease(newheap)#1
 heapavail()#1
