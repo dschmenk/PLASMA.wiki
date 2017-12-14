@@ -20,6 +20,8 @@
 
 [Hello World](https://github.com/dschmenk/PLASMA/wiki/Hello-World)
 
+[Sieve](https://github.com/dschmenk/PLASMA/wiki/Sieve)
+
 [Rod's LoRes Colors](https://github.com/dschmenk/PLASMA/wiki/Rod's-Colors)
 
 [Double LoRes Test](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Test)
