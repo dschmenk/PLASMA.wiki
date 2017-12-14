@@ -32,12 +32,17 @@ struc t_fileinfo
     word create_date
     word create_time
 end
+//
+// Globally accessible error code
+//
+byte perr
 ```
 ## The API:
 ```
 fileio:getpfx(path)
 fileio:setpfx(path)
 fileio:getfileinfo(path, fileinfo)
+fileio:geteof(refnum)
 fileio:open(path)
 fileio:close(refnum)
 fileio:read(refnum, buf, len)
