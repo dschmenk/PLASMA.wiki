@@ -23,7 +23,7 @@
 
 [Double LoRes](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Test)
 
-HiRes
+[HiRes](https://github.com/dschmenk/PLASMA/wiki/Hi-Res-Test)
 
 ROGUE
 
