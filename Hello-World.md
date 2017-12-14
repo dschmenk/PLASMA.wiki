@@ -1,3 +1,4 @@
+# [hello.pla](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/hello.pla)
 This is probably the simplest PLASMA program you can write:
 ```
 include "inc/cmdsys.plh"
