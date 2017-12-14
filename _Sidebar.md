@@ -17,7 +17,7 @@
 
 # Sample Code:
 
-Hello World
+[Hello World](https://github.com/dschmenk/PLASMA/wiki/Hello-World)
 
 Rod's LoRes Colors
 
