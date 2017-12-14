@@ -1,18 +1,11 @@
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
-
 [Command Line Args](https://github.com/dschmenk/PLASMA/wiki/Command-Line-Arguments-Parsing)
-
 [Console I/O](https://github.com/dschmenk/PLASMA/wiki/Console-I-O)
-
 [File I/O](https://github.com/dschmenk/PLASMA/wiki/File-I-O)
-
 [TCP/IP](https://github.com/dschmenk/PLASMA/wiki/Network-I-O)
-
 [Memory Manager](https://github.com/dschmenk/PLASMA/wiki/Memory-Manager)
-
 [SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
-
 [GamePort I/O](https://github.com/dschmenk/PLASMA/wiki/Game-Port-I-O)
 
 # Sample Code:
