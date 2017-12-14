@@ -28,7 +28,7 @@
 
 ROGUE
 
-RPN Calculator
+[RPN Calculator](https://github.com/dschmenk/PLASMA/wiki/RPN-Calculator)
 
 [HTTP Server](https://github.com/dschmenk/PLASMA/wiki/HTTP-Server)
 
