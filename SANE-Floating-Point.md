@@ -40,7 +40,7 @@ const FPUNORM    = $0000    //  0: normal
 const FPUDENORM  = $0001    //  1: denormal
 const FPUNEG     = $8000
 ```
-## SANE High-Level API
+## SANE High-Level Floating-Point Unit API
 ```
 fpu:reset
 fpu:getEnv
@@ -128,11 +128,11 @@ const FPSTR_EXP   = 4 // Force exponential format
 //
 // Parse string into decrecord, return SANE conversion output
 //
-predef str2ext(str, ext)#1
+def str2ext(str, ext)
 //
 // Convert extended FP to string using , return string
 //
-predef ext2str(ext, str, intdigits, fracdigits, format)#1
+def ext2str(ext, str, intdigits, fracdigits, format)
 ```
 ## SANE Low-Level Library
 ```
