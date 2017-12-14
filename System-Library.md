@@ -37,7 +37,7 @@ const modinitkeep = $4000
 //
 word sysvars
 ```
-### The exported API:
+### The Exported Functions:
 ```
 putc(c)#0
 putln()#0
