@@ -32,7 +32,7 @@ RPN Calculator
 
 [HTTP Server](https://github.com/dschmenk/PLASMA/wiki/HTTP-Server)
 
-Chat Client
+[Chat Client](https://github.com/dschmenk/PLASMA/wiki/Chat-Client-Server)
 
 MockingBoard/Speaker Music
 
