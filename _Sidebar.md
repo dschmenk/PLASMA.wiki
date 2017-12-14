@@ -26,7 +26,7 @@
 
 [HiRes Test](https://github.com/dschmenk/PLASMA/wiki/Hi-Res-Test)
 
-ROGUE
+[ROGUE](https://github.com/dschmenk/PLASMA/wiki/ROGUE)
 
 [RPN Calculator](https://github.com/dschmenk/PLASMA/wiki/RPN-Calculator)
 
