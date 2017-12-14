@@ -4,9 +4,9 @@ The game port libraries are used when connecting an Arduino to the game port con
 
 [Arduino Apple Slave](https://github.com/dschmenk/Arduino/tree/master/AppleSlave)
 
+# spiport.plh
 The connection is made by bit-banging an SPI like protocol between the Apple II and Arduino.
 The SPI protocol as managed through the SPI Low Level interface:
-# spiport.plh
 ## The Low-Level SPI Values:
 ```
 const SPI_SLAVE_READY = '@'
@@ -23,8 +23,8 @@ spiReadBuf(buf, len)
 spiDelay(time)
 spiReady()
 ```
-A wiring style library allows for controlling the I/O pins on the Arduino:
 # wireio.plh
+A wiring style library allows for controlling the I/O pins on the Arduino:
 ## The Wiring Values:
 ```
 //
@@ -51,8 +51,8 @@ const CMDSERAVAIL = 9
 const CMDSERREAD  = 10
 const CMDSERWRITE = 11
 ```
-If the Arduino has an SD card shield attached, the FAT file system can be accessed from the Apple II through the SD Fat Library:
 # sdfat.plh
+If the Arduino has an SD card shield attached, the FAT file system can be accessed from the Apple II through the SD Fat Library:
 ## The SD Fat Values:
 ```
 //
