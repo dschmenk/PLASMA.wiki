@@ -1,4 +1,4 @@
-The baseline CMD system library.
+The baseline CMD system library. It contains some useful functions for machine identification, basic console I/O, rudimentary memory management, and useful math operations.
 ## Command System Library:
 ```
 const MACHID_CLOCK = $01
@@ -54,6 +54,7 @@ heaprelease(newheap)#1
 heapavail()#1
 memset(addr,value,size)#0
 memcpy(dst,src,size)#0
+divmod(a,b)#2
 isugt(a,b)#1
 isuge(a,b)#1
 isult(a,b)#1
