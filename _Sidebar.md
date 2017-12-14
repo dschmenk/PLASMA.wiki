@@ -38,3 +38,6 @@ Chat Client
 MockingBoard/Speaker Music
 
 Gameport SPI
+
+# [Implementation](https://github.com/dschmenk/PLASMA#implementation)
+# [Links](https://github.com/dschmenk/PLASMA#links)
