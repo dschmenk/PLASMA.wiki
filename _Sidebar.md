@@ -38,7 +38,7 @@
 
 [MockingBoard/Speaker Music](https://github.com/dschmenk/PLASMA/wiki/Music-Sequencer)
 
-Gameport SPI
+[Gameport SPI](https://github.com/dschmenk/PLASMA/wiki/Game-Port-SD-FAT-I-O)
 
 # [Tutorial](https://github.com/dschmenk/PLASMA#tutorial)
 # [Reference](https://github.com/dschmenk/PLASMA#reference)
