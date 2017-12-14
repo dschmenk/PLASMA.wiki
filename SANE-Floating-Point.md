@@ -1,4 +1,25 @@
 Apple created a floating point library called SANE: [Standard Apple Numeric Environment](https://archive.org/download/Apple_Numerics_Manual/Apple_Numerics_Manual.pdf). These libraries provide a low-level, direct interface and a high level, RPN stack machine based interface to the SANE library. A string conversion library provides formatting for output and input of floating point values.
+## SANE String Library
+```
+//
+// String formatting bits
+//
+const FPSTR_FIXED = 1 // Fixed count of fractional digits
+const FPSTR_FLOAT = 0 // Floating count of fractional digits
+const FPSTR_STRIP = 2 // Strip trailing fractional zeros
+const FPSTR_EXP   = 4 // Force exponential format
+```
+## SANE String API
+```
+//
+// Parse string into decrecord, return SANE conversion output
+//
+str2ext(str, ext)
+//
+// Convert extended FP to string using , return string
+//
+ext2str(ext, str, intdigits, fracdigits, format)
+```
 ## SANE High-Level Floating-Point Unit Library
 ```
 //
@@ -115,27 +136,6 @@ fpu:powXY
 fpu:compXY
 fpu:annuityXY
 fpu:randNum
-```
-## SANE String Library
-```
-//
-// String formatting bits
-//
-const FPSTR_FIXED = 1 // Fixed count of fractional digits
-const FPSTR_FLOAT = 0 // Floating count of fractional digits
-const FPSTR_STRIP = 2 // Strip trailing fractional zeros
-const FPSTR_EXP   = 4 // Force exponential format
-```
-## SANE String API
-```
-//
-// Parse string into decrecord, return SANE conversion output
-//
-str2ext(str, ext)
-//
-// Convert extended FP to string using , return string
-//
-ext2str(ext, str, intdigits, fracdigits, format)
 ```
 ## SANE Low-Level Library
 ```
