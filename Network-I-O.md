@@ -1,6 +1,6 @@
 The `inet:initIP()` must be called before any other functions can be called. The ethernet driver will be dynamically loaded at this time.
 # inet.plh
-## The Network I/O API:
+## The Internet I/O API:
 ```
 inet:initIP()
 inet:serviceIP()
