@@ -1,2 +1,2 @@
 # [rod.pla](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rod.pla)
-This is a port of the program Rod's Colors from the old Apple II sample programs cassette/disk. No optimizations were done so as to compare directly with the BASIC version. It runs in Lo-Res graphics mode and it works on both the Apple II and Apple III (yes, even the Apple III).
+This is a port of the program Rod's Colors from the old Apple II sample programs cassette/disk. No optimizations were done so as to compare directly with the BASIC version. It runs in Lo-Res graphics mode and it works on both the Apple II and Apple /// (yes, even the Apple ///).
