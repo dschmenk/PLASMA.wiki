@@ -1,5 +1,7 @@
 Apple created a floating point library called SANE: [Standard Apple Numeric Environment](https://archive.org/download/Apple_Numerics_Manual/Apple_Numerics_Manual.pdf). These libraries require the [FP6502.CODE](https://github.com/dschmenk/PLASMA/blob/master/sysfiles/FP6502.CODE%23060000) and [ELEMS.CODE](https://github.com/dschmenk/PLASMA/blob/master/sysfiles/ELEMS.CODE%23060000) files be on the disk.
 
+***
+
 ### Floating Point <-> String Conversion
 A string conversion library provides formatting for output and input of floating point values. Accessed via:
 
@@ -35,6 +37,8 @@ ext2str(ext, str, intdigits, fracdigits, format)
 **Source Code:** [`fpstr.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fpstr.pla)
 
 **Sample Source:** [`rpncalc.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rpncalc.pla)
+
+***
 
 ### Floating Point Unit
 A high level, RPN stack based interface to the SANE library. Accessed via:
@@ -169,6 +173,8 @@ fpu:randNum
 **Source Code:** [`fpu.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fpu.pla)
 
 **Sample Source:** [`rpncalc.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rpncalc.pla)
+
+***
 
 ### SANE Interface
 The low-level, direct interface to the SANE library. Accessed via:
