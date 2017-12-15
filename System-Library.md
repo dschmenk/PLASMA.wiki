@@ -5,7 +5,7 @@ Accessed via:
 
 **Usage:**
 
-`include "inc/cmdsys.plh"`
+[`include "inc/cmdsys.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/cmdsys.plh)
 
 **Values:**
 ```
