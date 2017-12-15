@@ -304,20 +304,20 @@ end
 **FP6502 API:**
 
 ```
-sane:fpInit()
-sane:fpHalt
-sane:fpOp0
-sane:fpOp1
-sane:fpOp2
-sane:fpOp3
+sane:initFP()
+sane:haltFP
+sane:op0FP
+sane:op1FP
+sane:op2FP
+sane:op3FP
+sane:saveZP
+sane:restoreZP
 ```
 
 **ELEMS API:**
 
 ```
-sane:elOp1
-sane:elOp2
-sane:elOp3
-sane:zpSave
-sane:zpRestore
+sane:op1ELEM
+sane:op2ELEM
+sane:op3ELEM
 ```
