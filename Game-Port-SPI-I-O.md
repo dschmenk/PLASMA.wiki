@@ -8,13 +8,9 @@ The game port libraries are used when connecting an Arduino to the game port con
 The connection is made by bit-banging an SPI like protocol between the Apple II and Arduino.
 The SPI protocol as managed through the SPI Low Level interface. Accessed via:
 
-**Compatibility:**
+**Compatibility:** `II`
 
-`II`
-
-**Usage:**
-
-[`include "inc/spiport.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/spiport.plh)
+**Usage:** [`include "inc/spiport.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/spiport.plh)
 
 **Values:**
 
@@ -39,9 +35,9 @@ spiReady()
 ### Wiring Library
 A wiring style library allows for controlling the I/O pins on the Arduino. Accessed via:
 
-**Usage:**
+**Compatibility:** `II`
 
-[`include "inc/wireio.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/wireio.plh)
+**Usage:** [`include "inc/wireio.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/wireio.plh)
 
 **Values:**
 
@@ -74,9 +70,9 @@ const CMDSERWRITE = 11
 ### SD Card FAT Filesystem Access
 If the Arduino has an SD card shield attached, the FAT filesystem can be accessed from the Apple II through the SD Fat Library. Accessed via:
 
-**Usage:**
+**Compatibility:** `II`
 
-[`include "inc/sdfat.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/sdfat.plh)
+**Usage:** [`include "inc/sdfat.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/sdfat.plh)
 
 **Values:**
 
