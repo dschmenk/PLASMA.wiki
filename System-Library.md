@@ -65,3 +65,9 @@ isule(a,b)#1
 modload(mod)#1
 modexec(modfile)#1
 modaddr(str)#1
+```
+
+**Source Code:** [`cmd.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/vmsrc/cmd.pla), [`a1cmd.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/vmsrc/a1cmd.pla), [`soscmd.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/vmsrc/soscmd.pla)
+
+**Sample Code:** [`hello.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/hello.pla),
+ [`test.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/test.pla), [`testlib.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/testlib.pla)
