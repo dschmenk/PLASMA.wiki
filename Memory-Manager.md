@@ -1,12 +1,8 @@
 The Memory Manager Library provides a handle based memory manager with backing store. It automatically searches for the best backing store device: RAM disk, then hard disk, then floppy disk. Accessed via:
 
-**Compatibility:**
+**Compatibility:** `II, ///`
 
-`II, ///`
-
-**Usage:**
-
-[`include "inc/memmgr.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/memmgr.plh)
+**Usage:** [`include "inc/memmgr.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/memmgr.plh)
 
 **Values:**
 ```
