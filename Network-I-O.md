@@ -1,5 +1,9 @@
 The `inet:initIP()` must be called before any other functions can be called. The ethernet driver will be dynamically loaded at this time. Accessed via:
 
+**Compatibility:**
+
+`II, ///`
+
 **Usage:**
 
 [`include "inc/inet.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/inet.plh)
