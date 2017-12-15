@@ -14,7 +14,7 @@
 
 [SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
 
-[GamePort I/O](https://github.com/dschmenk/PLASMA/wiki/Game-Port-I-O)
+[GamePort SPI](https://github.com/dschmenk/PLASMA/wiki/Game-Port-I-O)
 
 # Sample Code:
 
