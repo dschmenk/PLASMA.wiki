@@ -32,7 +32,7 @@ str2ext(str, ext)
 ext2str(ext, str, intdigits, fracdigits, format)
 ```
 
-**Sample Source:** `[rpncalc.pla](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rpncalc.pla)
+**Sample Source:** [`rpncalc.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rpncalc.pla)
 
 ### Floating Point Unit
 A high level, RPN stack based interface to the SANE library. Accessed via:
@@ -164,7 +164,7 @@ fpu:annuityXY
 fpu:randNum
 ```
 
-**Sample Source:** `[rpncalc.pla](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rpncalc.pla)
+**Sample Source:** [`rpncalc.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rpncalc.pla)
 
 ### SANE Interface
 The low-level, direct interface to the SANE library. Accessed via:
@@ -326,4 +326,4 @@ sane:op2ELEM
 sane:op3ELEM
 ```
 
-**Sample Source:** `[sanoty.pla](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/sanity.pla)
+**Sample Source:** [`sanity.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/sanity.pla)
