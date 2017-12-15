@@ -14,6 +14,8 @@
 
 [Fibers (Threads)](https://github.com/dschmenk/PLASMA/wiki/Fiber-Threads)
 
+[Double Lo-Res Graphics](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Graphics)
+
 [SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
 
 [GamePort SPI](https://github.com/dschmenk/PLASMA/wiki/Game-Port-SPI-I-O)
