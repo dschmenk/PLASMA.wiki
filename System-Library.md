@@ -1,11 +1,11 @@
 The baseline CMD system library. It contains some useful functions for machine identification, basic console I/O, rudimentary memory management, and useful math operations.
 Accessed via:
 
-### Usage:
+**Usage:**
 
 [`include "inc/cmdsys.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/cmdsys.plh)
 
-### Values:
+**Values:**
 ```
 const MACHID_CLOCK = $01
 const MACHID_80COL = $02
@@ -38,7 +38,7 @@ const resxhgr2    = $0080
 const modkeep     = $2000
 const modinitkeep = $4000
 ```
-### Functions:
+**Functions:**
 ```
 putc(c)#0
 putln()#0
