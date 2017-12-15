@@ -4,6 +4,8 @@ The game port libraries are used when connecting an Arduino to the game port con
 
 [Arduino Apple Slave](https://github.com/dschmenk/Arduino/tree/master/AppleSlave)
 
+***
+
 ### Low Level SPI Port
 The connection is made by bit-banging an SPI like protocol between the Apple II and Arduino.
 The SPI protocol as managed through the SPI Low Level interface. Accessed via:
@@ -31,6 +33,12 @@ spiReadBuf(buf, len)
 spiDelay(time)
 spiReady()
 ```
+
+**Source Code:** [`spiport.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/spiport.pla)
+
+**Sample Source:** [`sdfat.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/sdfat.pla)
+
+***
 
 ### Wiring Library
 A wiring style library allows for controlling the I/O pins on the Arduino. Accessed via:
@@ -66,6 +74,8 @@ const CMDSERAVAIL = 9
 const CMDSERREAD  = 10
 const CMDSERWRITE = 11
 ```
+
+***
 
 ### SD Card FAT Filesystem Access
 If the Arduino has an SD card shield attached, the FAT filesystem can be accessed from the Apple II through the SD Fat Library. Accessed via:
@@ -117,3 +127,7 @@ sdFAT:truncateFile
 sdFAT:isDir
 sdFAT:isFile
 ```
+
+**Source Code:** [`sdfat.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/sdfat.pla)
+
+**Sample Source:** [`fatcat.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatcat.pla), [`fatget`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatget.pla), [`fatput.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatput.pla), [`fatreaddsk.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatreaddsk.pla), [`fatwritedsk.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatwritedsk.pla)
