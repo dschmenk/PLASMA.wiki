@@ -2,13 +2,9 @@
 
 **TODO: Finish header file implementation**
 
-**Compatibility:**
+**Compatibility:** `1, II, ///`
 
-`1, II, ///`
-
-**Usage:**
-
-[`include "inc/fiber.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fiber.pla)
+**Usage:** [`include "inc/fiber.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fiber.pla)
 
 **Functions:**
 
