@@ -1,6 +1,6 @@
 The game port libraries are used when connecting an Arduino to the game port connector with this setup:
 
-[schmenk.is-a-geek.com](http://schmenk.is-a-geek.com/wordpress/?p=233)
+[Apple II, meet Arduino](http://schmenk.is-a-geek.com/wordpress/?p=233)
 
 [Arduino Apple Slave](https://github.com/dschmenk/Arduino/tree/master/AppleSlave)
 
