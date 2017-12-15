@@ -1,5 +1,5 @@
 The baseline CMD system library. It contains some useful functions for machine identification, basic console I/O, rudimentary memory management, and useful math operations.
-Implemented in:
+Accessed via:
 
 ### [cmdsys.plh](https://github.com/dschmenk/PLASMA/blob/master/src/inc/cmdsys.plh)
 
