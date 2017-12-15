@@ -3,6 +3,10 @@ Apple created a floating point library called SANE: [Standard Apple Numeric Envi
 ### Floating Point <-> String Conversion
 A string conversion library provides formatting for output and input of floating point values. Accessed via:
 
+**Compatibility:**
+
+`1, II, ///`
+
 **Usage:**
 
 [`include "inc/fpstr.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/fpstr.plh)
