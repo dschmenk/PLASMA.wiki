@@ -32,6 +32,8 @@ str2ext(str, ext)
 ext2str(ext, str, intdigits, fracdigits, format)
 ```
 
+**Source Code:** [`fpstr.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fpstr.pla)
+
 **Sample Source:** [`rpncalc.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rpncalc.pla)
 
 ### Floating Point Unit
@@ -163,6 +165,8 @@ fpu:compXY
 fpu:annuityXY
 fpu:randNum
 ```
+
+**Source Code:** [`fpu.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fpu.pla)
 
 **Sample Source:** [`rpncalc.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rpncalc.pla)
 
@@ -325,5 +329,7 @@ sane:op1ELEM
 sane:op2ELEM
 sane:op3ELEM
 ```
+
+**Source Code:** [`sane.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/sane.pla)
 
 **Sample Source:** [`sanity.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/sanity.pla)
