@@ -28,7 +28,7 @@ ext2str(ext, str, intdigits, fracdigits, format)
 ## Floating Point Unit
 A high level, RPN stack based interface to the SANE library.
 ### Usage:
-[`include inc/fpu.plh`)[(https://github.com/dschmenk/PLASMA/blob/master/src/inc/fpu.plh)
+[`include inc/fpu.plh`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/fpu.plh)
 ### Values:
 ```
 //
@@ -149,7 +149,7 @@ fpu:randNum
 ## SANE Interface
 The low-level, direct interface to the SANE library.
 ### Usage:
-[`include inc/sane.plh`)[(https://github.com/dschmenk/PLASMA/blob/master/src/inc/sane.plh)
+[`include inc/sane.plh`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/sane.plh)
 ### Values:
 ```
 //-----------------------------------------------------------
