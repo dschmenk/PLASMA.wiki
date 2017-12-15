@@ -2,7 +2,7 @@ A library to interface to either SOS on the Apple /// or ProDOS on the Apple II.
 
 **Usage:**
 
-['include inc/# fileio.plh'](https://github.com/dschmenk/PLASMA/blob/master/src/inc/fileio.plh)
+[`include inc/# fileio.plh`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/fileio.plh)
 
 **Values:**
 
