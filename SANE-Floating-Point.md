@@ -1,10 +1,14 @@
 Apple created a floating point library called SANE: [Standard Apple Numeric Environment](https://archive.org/download/Apple_Numerics_Manual/Apple_Numerics_Manual.pdf).
 
-## Floating Point <-> String Conversion
-A string conversion library provides formatting for output and input of floating point values.
-### Usage:
+### Floating Point <-> String Conversion
+A string conversion library provides formatting for output and input of floating point values. Accessed via:
+
+**Usage:**
+
 [`include inc/fpstr.plh`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/fpstr.plh)
-### Values:
+
+**Values:**
+
 ```
 //
 // String formatting bits
@@ -14,7 +18,9 @@ const FPSTR_FLOAT = 0 // Floating count of fractional digits
 const FPSTR_STRIP = 2 // Strip trailing fractional zeros
 const FPSTR_EXP   = 4 // Force exponential format
 ```
-### Functions:
+
+**Functions:**
+
 ```
 //
 // Parse string into decrecord, return SANE conversion output
@@ -25,11 +31,16 @@ str2ext(str, ext)
 //
 ext2str(ext, str, intdigits, fracdigits, format)
 ```
-## Floating Point Unit
-A high level, RPN stack based interface to the SANE library.
-### Usage:
+
+### Floating Point Unit
+A high level, RPN stack based interface to the SANE library. Accessed via:
+
+**Usage:**
+
 [`include inc/fpu.plh`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/fpu.plh)
-### Values:
+
+**Values:**
+
 ```
 //
 // FPU register type
@@ -70,7 +81,9 @@ const FPUNORM    = $0000    //  0: normal
 const FPUDENORM  = $0001    //  1: denormal
 const FPUNEG     = $8000
 ```
-### FP6502 API:
+
+**FP6502 API:**
+
 ```
 fpu:reset
 fpu:getEnv
@@ -125,7 +138,9 @@ fpu:roundX
 fpu:sqrtX
 fpu:squareX
 ```
-### ELEMS API:
+
+**ELEMS API:**
+
 ```
 fpu:cosX
 fpu:sinX
@@ -146,11 +161,16 @@ fpu:compXY
 fpu:annuityXY
 fpu:randNum
 ```
-## SANE Interface
-The low-level, direct interface to the SANE library.
-### Usage:
+
+### SANE Interface
+The low-level, direct interface to the SANE library. Accessed via:
+
+**Usage:**
+
 [`include inc/sane.plh`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/sane.plh)
-### Values:
+
+**Values:**
+
 ```
 //-----------------------------------------------------------
 // Operation code masks.
@@ -280,7 +300,9 @@ struc t_bigint
     byte[8] l_int
 end
 ```
-### FP6502 API:
+
+**FP6502 API:**
+
 ```
 sane:fpInit()
 sane:fpHalt
@@ -289,7 +311,9 @@ sane:fpOp1
 sane:fpOp2
 sane:fpOp3
 ```
-### ELEMS API:
+
+**ELEMS API:**
+
 ```
 sane:elOp1
 sane:elOp2
