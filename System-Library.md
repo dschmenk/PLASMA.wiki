@@ -3,11 +3,11 @@ Accessed via:
 
 ### [cmdsys.plh](https://github.com/dschmenk/PLASMA/blob/master/src/inc/cmdsys.plh)
 
-^Usage:^
+**Usage:**
 
 `include "inc/cmdsys.plh"`
 
-### The System Values:
+**The System Values:**
 ```
 const MACHID_CLOCK = $01
 const MACHID_80COL = $02
@@ -40,7 +40,7 @@ const resxhgr2    = $0080
 const modkeep     = $2000
 const modinitkeep = $4000
 ```
-### The Exported Functions:
+**The Exported Functions:**
 ```
 putc(c)#0
 putln()#0
