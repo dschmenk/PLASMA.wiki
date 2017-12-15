@@ -7,7 +7,7 @@ Usage:
 
 `include "inc/cmdsys.plh"`
 
-## The System Values:
+### The System Values:
 ```
 const MACHID_CLOCK = $01
 const MACHID_80COL = $02
