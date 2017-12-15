@@ -12,6 +12,8 @@
 
 [Memory Manager](https://github.com/dschmenk/PLASMA/wiki/Memory-Manager)
 
+[Fibers (Threads)](https://github.com/dschmenk/PLASMA/wiki/Fiber-Threads)
+
 [SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
 
 [GamePort SPI](https://github.com/dschmenk/PLASMA/wiki/Game-Port-SPI-I-O)
