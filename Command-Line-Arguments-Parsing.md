@@ -6,7 +6,7 @@ The command line arguments can be parsed from the module. Note that the command 
 
 `include "inc/args.plh"`
 
-**API:**
+**Functions:**
 ```
 argFirst()
 argNext(str)
