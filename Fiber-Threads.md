@@ -17,3 +17,7 @@ fbrYield()
 fbrHalt()#0
 fbrResume(fid)#0
 ```
+
+**Source Code:** [`fiber.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fiber.pla)
+
+**Sample Source:** [`fiber.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fiber.pla)
