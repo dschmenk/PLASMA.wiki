@@ -1,4 +1,3 @@
-# inet.plh
 The `inet:initIP()` must be called before any other functions can be called. The ethernet driver will be dynamically loaded at this time. Accessed via:
 
 **Usage:**
