@@ -4,16 +4,24 @@ The game port libraries are used when connecting an Arduino to the game port con
 
 [Arduino Apple Slave](https://github.com/dschmenk/Arduino/tree/master/AppleSlave)
 
-# spiport.plh
+### Low Level SPI Port
 The connection is made by bit-banging an SPI like protocol between the Apple II and Arduino.
-The SPI protocol as managed through the SPI Low Level interface:
-## The Low-Level SPI Values:
+The SPI protocol as managed through the SPI Low Level interface. Accessed via:
+
+**Usage:**
+
+[`include "inc/spiport.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/spiport.plh)
+
+**Values:**
+
 ```
 const SPI_SLAVE_READY = '@'
 const SPI_SLAVE_ERROR = '!'
 const SPI_SLAVE_BUSY  = $FF
 ```
-## The Low-Level SPI API:
+
+**Functions:**
+
 ```
 spiXferByte(outbyte)
 spiSend(data)
@@ -23,9 +31,17 @@ spiReadBuf(buf, len)
 spiDelay(time)
 spiReady()
 ```
+
+### Wiring Library
 # wireio.plh
-A wiring style library allows for controlling the I/O pins on the Arduino:
-## The Wiring Values:
+A wiring style library allows for controlling the I/O pins on the Arduino. Accessed via:
+
+**Usage:**
+
+[`include "inc/wire.plh"](https://github.com/dschmenk/PLASMA/blob/master/src/inc/wireio.plh)
+
+**Values:**
+
 ```
 //
 // Wiring constants for Arduino
@@ -51,9 +67,16 @@ const CMDSERAVAIL = 9
 const CMDSERREAD  = 10
 const CMDSERWRITE = 11
 ```
-# sdfat.plh
-If the Arduino has an SD card shield attached, the FAT file system can be accessed from the Apple II through the SD Fat Library:
-## The SD Fat Values:
+
+### SD Card FAT Filesystem Access
+If the Arduino has an SD card shield attached, the FAT filesystem can be accessed from the Apple II through the SD Fat Library. Accessed via:
+
+**Usage:**
+
+[`include "inc/sdfat.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/sdfat.plh)
+
+**Values:**
+
 ```
 //
 // Open flags
@@ -68,7 +91,9 @@ const O_CREAT  = $40
 const O_EXCL   = $80
 const MAX_FAT_BUF_SIZE = 512
 ```
-## The SD Fat API:
+
+**API:**
+
 ```
 sdFAT:dirGet
 sdFAT:dirSet
