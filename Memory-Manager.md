@@ -31,3 +31,7 @@ hmemRef(hmem)#0
 hmemDel(hmem)#0
 hmemFre(lptr)
 ```
+
+**Source Code:** [`memmgr.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/memmgr.pla)
+
+**Sample Source:** [`memtest.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/memtest.pla)
