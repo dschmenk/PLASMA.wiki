@@ -37,7 +37,7 @@ A wiring style library allows for controlling the I/O pins on the Arduino. Acces
 
 **Usage:**
 
-[`include "inc/wire.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/wireio.plh)
+[`include "inc/wireio.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/wireio.plh)
 
 **Values:**
 
