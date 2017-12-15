@@ -3,7 +3,8 @@ A basic library for interacting with the console. Beyond the put* and get* funct
 **Compatibility:**
 
 `1*, II, ///`
-* Apple 1 doesn't support cursor addressing or lo-res graphics
+
+\* Apple 1 doesn't support cursor addressing or lo-res graphics
 
 **Usage:**
 
