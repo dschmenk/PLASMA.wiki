@@ -3,17 +3,17 @@ Accessed via:
 
 ### [conio.plh](https://github.com/dschmenk/PLASMA/blob/master/src/inc/conio.plh)
 
-Usage:
+**Usage:**
 
 `include "inc/conio.plh"`
 
-## The Console I/O Values:
+**Values:**
 ```
 const NORMAL  = $FF
 const INVERSE = $3F
 const FLASH   = $7F
 ```
-## The Console I/O API:
+**API:**
 ```
 conio:keypressed()
 conio:home()
