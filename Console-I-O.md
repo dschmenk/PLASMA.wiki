@@ -1,12 +1,15 @@
 A basic library for interacting with the console. Aside from the put* and get* from cmdsys, there are routines to clear the screen, position the cursor, even draw LoRes Graphics.
+
 **Usage:**
 [`include "inc/conio.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/conio.plh)
+
 **Values:**
 ```
 const NORMAL  = $FF
 const INVERSE = $3F
 const FLASH   = $7F
 ```
+
 **API:**
 ```
 conio:keypressed()
