@@ -1,5 +1,11 @@
 A library to interface to either SOS on the Apple /// or ProDOS on the Apple II. Accessed via:
 
+**Compatibility:**
+
+`1*, II, ///`
+
+\* Apple 1 only supports reading of entire file at once
+
 **Usage:**
 
 [`include "inc/fileio.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/fileio.plh)
