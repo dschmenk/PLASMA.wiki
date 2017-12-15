@@ -14,7 +14,7 @@
 
 [Fibers (Threads)](https://github.com/dschmenk/PLASMA/wiki/Fiber-Threads)
 
-[Double Lo-Res Graphics](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Graphics)
+[Double LoRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Graphics)
 
 [SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
 
