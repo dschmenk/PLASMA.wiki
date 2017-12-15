@@ -3,7 +3,7 @@ Accessed via:
 
 ### [cmdsys.plh](https://github.com/dschmenk/PLASMA/blob/master/src/inc/cmdsys.plh)
 
-_Usage:_
+^Usage:^
 
 `include "inc/cmdsys.plh"`
 
