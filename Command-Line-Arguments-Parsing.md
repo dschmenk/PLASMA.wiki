@@ -2,11 +2,11 @@ The command line arguments can be parsed from the module. Note that the command 
 
 ### [args.plh](https://github.com/dschmenk/PLASMA/blob/master/src/inc/args.plh)
 
-Usage:
+**Usage:*8
 
 `include "inc/args.plh"`
 
-## The API:
+**API:**
 ```
 argFirst()
 argNext(str)
