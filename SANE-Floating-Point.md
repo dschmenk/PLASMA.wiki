@@ -1,4 +1,4 @@
-Apple created a floating point library called SANE: [Standard Apple Numeric Environment](https://archive.org/download/Apple_Numerics_Manual/Apple_Numerics_Manual.pdf).
+Apple created a floating point library called SANE: [Standard Apple Numeric Environment](https://archive.org/download/Apple_Numerics_Manual/Apple_Numerics_Manual.pdf). These libraries require the [FP6502.CODE](https://github.com/dschmenk/PLASMA/blob/master/sysfiles/FP6502.CODE%23060000) and [ELEMS.CODE](https://github.com/dschmenk/PLASMA/blob/master/sysfiles/ELEMS.CODE%23060000) files be on the disk.
 
 ### Floating Point <-> String Conversion
 A string conversion library provides formatting for output and input of floating point values. Accessed via:
