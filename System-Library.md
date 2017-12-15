@@ -7,7 +7,7 @@ Accessed via:
 
 `include "inc/cmdsys.plh"`
 
-**The System Values:**
+**Values:**
 ```
 const MACHID_CLOCK = $01
 const MACHID_80COL = $02
@@ -40,7 +40,7 @@ const resxhgr2    = $0080
 const modkeep     = $2000
 const modinitkeep = $4000
 ```
-**The Exported Functions:**
+**Functions:**
 ```
 putc(c)#0
 putln()#0
