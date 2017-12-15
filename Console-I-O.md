@@ -1,4 +1,4 @@
-A basic library for interacting with the console. Aside from the put* and get* from cmdsys, there are routines to clear the screen, position the cursor, even draw LoRes Graphics. Accessed via:
+A basic library for interacting with the console. Beyond the put* and get* functions from the [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library), there are routines to clear the screen, position the cursor, even draw LoRes Graphics on II and /// machines. Accessed via:
 
 **Usage:**
 
