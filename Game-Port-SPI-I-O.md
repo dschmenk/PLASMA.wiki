@@ -8,6 +8,10 @@ The game port libraries are used when connecting an Arduino to the game port con
 The connection is made by bit-banging an SPI like protocol between the Apple II and Arduino.
 The SPI protocol as managed through the SPI Low Level interface. Accessed via:
 
+**Compatibility:**
+
+`II`
+
 **Usage:**
 
 [`include "inc/spiport.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/spiport.plh)
