@@ -1,14 +1,10 @@
 A basic library for interacting with the console. Beyond the put* and get* functions from the [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library), there are routines to clear the screen, position the cursor, even draw LoRes Graphics on II and /// machines. Accessed via:
 
-**Compatibility:**
-
-`1*, II, ///`
+**Compatibility:** `1*, II, ///`
 
 \* Apple 1 doesn't support cursor addressing or lo-res graphics
 
-**Usage:**
-
-[`include "inc/conio.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/conio.plh)
+**Usage:** [`include "inc/conio.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/conio.plh)
 
 **Values:**
 
