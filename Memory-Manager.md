@@ -1,13 +1,20 @@
 # memmgr.plh
-The Memory Manager Library provides a handle based memory manager with backing store. It automatically searches for the best backing store device: RAM disk, then hard disk, then floppy disk.
-## The Memory Manager Values:
+The Memory Manager Library provides a handle based memory manager with backing store. It automatically searches for the best backing store device: RAM disk, then hard disk, then floppy disk. Accessed via:
+
+**Usage:**
+
+[`include "inc/memmgr.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/memmgr.plh)
+
+**Values:**
 ```
 //
 // Max size of a memory block
 //
 const MAX_MEMBLK_SIZE = $2000
 ```
-## The Memory Manager API:
+
+**Functions:**
+
 ```
 //
 // Utility Functions
