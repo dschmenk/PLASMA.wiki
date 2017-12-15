@@ -18,6 +18,8 @@
 
 [GamePort SPI](https://github.com/dschmenk/PLASMA/wiki/Game-Port-SPI-I-O)
 
+[GamePort Wiring](https://github.com/dschmenk/PLASMA/wiki/Game-Port-Wiring)
+
 # Sample Code:
 
 [Hello World](https://github.com/dschmenk/PLASMA/wiki/Hello-World)
