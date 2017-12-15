@@ -3,7 +3,7 @@ Accessed via:
 
 **Compatibility:**
 
-Apple 1, Apple II, APPLE ///
+Apple 1, Apple II, Apple ///
 
 **Usage:**
 
