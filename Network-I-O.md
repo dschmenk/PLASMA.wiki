@@ -19,3 +19,7 @@ inet:resolveIP(namestr, ipaddr)
 inet:setCallback(chan, callback)
 inet:setParam(chan, param)
 ```
+
+**Source Code:** [`inet.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/inet.pla), [`dhcp.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/dhcp.pla), [`uthernet2.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/uthernet2.pla)
+
+**Sample Source:** [`httpd.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/httpd.pla)
