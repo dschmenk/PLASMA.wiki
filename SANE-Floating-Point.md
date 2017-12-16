@@ -3,7 +3,7 @@ Apple created a floating point library called SANE: [Standard Apple Numeric Envi
 ***
 
 ### Floating Point <-> String Conversion
-A string conversion library provides formatting for output and input of floating point values. Accessed via:
+A string conversion library provides formatting for output and input of floating point values.
 
 **Compatibility:** `1, II, ///`
 
