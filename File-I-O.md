@@ -1,4 +1,4 @@
-A library to interface to either SOS on the Apple /// or ProDOS on the Apple II. Accessed via:
+A library to interface to either SOS on the Apple /// or ProDOS on the Apple II.
 
 **Compatibility:** `1*, II, ///`
 
