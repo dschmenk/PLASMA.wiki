@@ -8,7 +8,7 @@
 
 [File I/O](https://github.com/dschmenk/PLASMA/wiki/File-I-O)
 
-[TCP/IP](https://github.com/dschmenk/PLASMA/wiki/Network-I-O)
+[Network I/O](https://github.com/dschmenk/PLASMA/wiki/Network-I-O)
 
 [Memory Manager](https://github.com/dschmenk/PLASMA/wiki/Memory-Manager)
 
