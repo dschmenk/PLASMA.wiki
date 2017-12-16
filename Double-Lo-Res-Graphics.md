@@ -20,8 +20,8 @@ dgrBLT(buff, x, y, width, height, src)#0
 dgrTile(buff, x, y, src)#0
 dgrTileStr(buff, x, y, tilestr, strlen, tilebuff)#0
 dgrFill(buff, x, y, tile)#0
-dgrMode#1
-txtMode#0
+dgrMode()#1
+txtMode()#0
 dgrShow(page)#1
 dgrColor(clr)#0
 dgrLine(buff, x1, y1, x2, y2)#0
