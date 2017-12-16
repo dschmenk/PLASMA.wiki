@@ -1,4 +1,4 @@
-A simple library implementing a [Wiring](http://wiring.org.co/) style API for the game port. Accessed via:
+A simple library implementing a [Wiring](http://wiring.org.co/) style API for the game port.
 
 **Compatibility:** `II`
 
