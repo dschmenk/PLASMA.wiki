@@ -1,4 +1,4 @@
-Useful functions to make drawing on the double lo-res screen much easier. Accessed via:
+Useful functions to make drawing on the double lo-res screen much easier.
 
 **Compatibility:** `128K //e, //c`
 
