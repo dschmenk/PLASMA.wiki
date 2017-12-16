@@ -1,7 +1,5 @@
 Useful functions to make drawing on the double lo-res screen much easier. Accessed via:
 
-**TODO: Finish gdr.plh**
-
 **Compatibility:** `128K //e, //c`
 
 **Usage:** [`include "inc/dgr.plh"`]()
