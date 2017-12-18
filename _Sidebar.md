@@ -46,7 +46,12 @@
 
 [GamePort SPI](https://github.com/dschmenk/PLASMA/wiki/Game-Port-SPI-SD-FAT)
 
-# [Tutorial](https://github.com/dschmenk/PLASMA#tutorial)
-# [Reference](https://github.com/dschmenk/PLASMA#reference)
-# [Implementation](https://github.com/dschmenk/PLASMA#implementation)
-# [Links](https://github.com/dschmenk/PLASMA#links)
+# Language:
+
+[Tutorial](https://github.com/dschmenk/PLASMA#tutorial)
+
+[Reference](https://github.com/dschmenk/PLASMA#reference)
+
+[Implementation](https://github.com/dschmenk/PLASMA#implementation)
+
+[Links](https://github.com/dschmenk/PLASMA#links)
