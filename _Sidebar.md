@@ -14,6 +14,8 @@
 
 [Fibers (Threads)](https://github.com/dschmenk/PLASMA/wiki/Fiber-Threads)
 
+[Long Jump](https://github.com/dschmenk/PLASMA/wiki/Long-Jump)
+
 [Double LoRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Graphics)
 
 [SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
