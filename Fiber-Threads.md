@@ -10,8 +10,8 @@
 
 ```
 fbrInit(numPool)
-fbrStop(fid)
-fbrExit()
+fbrStop(fid)#0
+fbrExit()#0
 fbrStart(defaddr, param)
 fbrYield()
 fbrHalt()#0
