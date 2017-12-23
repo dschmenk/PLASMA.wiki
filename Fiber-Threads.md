@@ -13,7 +13,7 @@ fbrInit(numPool)
 fbrStop(fid)#0
 fbrExit()#0
 fbrStart(defaddr, param)
-fbrYield()
+fbrYield()#0
 fbrHalt()#0
 fbrResume(fid)#0
 ```
