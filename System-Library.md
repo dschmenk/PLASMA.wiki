@@ -86,9 +86,6 @@ isugt(a,b)#1
 isuge(a,b)#1
 isult(a,b)#1
 isule(a,b)#1
-modload(mod)#1
-modexec(modfile)#1
-modaddr(str)#1
 ```
 
 **Source Code:** [`cmd.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/vmsrc/cmd.pla), [`a1cmd.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/vmsrc/a1cmd.pla), [`soscmd.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/vmsrc/soscmd.pla)
