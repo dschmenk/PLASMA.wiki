@@ -56,4 +56,6 @@
 
 [Implementation](https://github.com/dschmenk/PLASMA#implementation)
 
+[Porting Guide](https://github.com/dschmenk/PLASMA/wiki/Porting-Guide)
+
 [Links](https://github.com/dschmenk/PLASMA#links)
