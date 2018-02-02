@@ -2,6 +2,22 @@ PLASMA is designed to run on the Apple I, Apple ///, and all versions of the App
 
 ## Minimum requirements for any porting effort
 
+A full PLASMA virtual machine implementation is built from two parts:
+* A PLASMA bytecode interpreter. This is written in 6502 assembler and the source code can be seen in vmsrc/plvm*.s. vmsrc/plvm01.s is the Apple I implementation.
+* "cmd", written in a mixture of PLASMA language code and 6502 assembler. This runs on top of the bytecode interpreter. It is responsible for interacting with the user. In particular, it responds to the command '+foo' by loading and executing the module 'foo' from disk. This involves loading PLASMA modules from disk into RAM recursively to satisfy inter-module dependencies and fixing up symbol references. The source code for this can be seen in vmsrc/*cmd.pla. vmsrc/a1cmd.pla is the Apple I implementation.
+
+The Apple I implementation combines the two parts into a single executable. a1cmd.pla is compiled into a1cmd.a, and this is included directly from plvm01.s (see the label A1CMD). For a minimal or initial port to another system, this is likely to be the best approach to use - it means that no disk I/O is needed from within the VM in order to start executing "cmd". Everything up to and including allowing the user to enter commands at the prompt can be tested with no more complex I/O than get/put character, which are supported by just about every system. (The Apple II implementation has the bytecode interpreter load "cmd" from disk. Even if you think this is a desirable feature in your port, it is probably easiest to stick with the Apple I style to start with.)
+
+The bytecode interpreter absolutely has to be ported. It is highly desirable to also port "cmd", but it is possible (if only as an intermediate stage in the port) to replace "cmd" with a simpler PLASMA program, such as:
+```
+const addr = $4000
+*addr = $1234
+done
+```
+
+This allows the bytecode interpreter to be tested independently of "cmd". For example, after building an executable using the bytecode interpreter and the above mini "cmd", running it should store $1234 at address $4000 if the relevant VM opcodes have been implemented correctly - this can be verified using a debugger/monitor.
+
+If your system has no concept of terminal I/O (perhaps it is a games console?), the same technique allows you to write a PLASMA program which runs in place of the interactive "cmd" when the executable is started.
 
 ## Porting to other 6502-based retro systems
 
