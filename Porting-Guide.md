@@ -10,6 +10,10 @@ PLASMA is designed to run on the Apple I, Apple ///, and all versions of the App
 
 ## Porting to other 8-bit microprocessor systems
 
+## Porting to 16-bit microprocessor systems
+
+There is a somewhat raw implementation of the PLASMA VM for the homebrew 16-bit OPC6 CPU discussed here: http://anycpu.org/forum/viewtopic.php?f=3&t=426 This implementation doesn't have the latest VM opcode changes, so you must use a version of the PLASMA compiler from the same time as the thread posts.
+
 
 ## Potential for incorporating ports in mainline PLASMA project
 
