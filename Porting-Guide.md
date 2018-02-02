@@ -17,7 +17,7 @@ done
 
 This allows the bytecode interpreter to be tested independently of "cmd". For example, after building an executable using the bytecode interpreter and the above mini "cmd", running it should store $1234 at address $4000 if the VM has started up correctly and the relevant VM opcodes have been implemented correctly - this can be verified using a debugger/monitor. (If you are porting to a 6502 system, it is highly likely the VM opcodes will be implemented correctly as you can use the Apple code almost unmodified, but this test is still useful as it shows that the VM has started up correctly and executed bytecodes.)
 
-If your system has no concept of terminal I/O (perhaps it is a games console?), the same technique allows you to write a PLASMA program which runs in place of the interactive "cmd" when the executable is started.
+If your system has no concept of terminal I/O (perhaps it is a games console?) or has no disks (needed by a full PLASMA implementation for random access to modules stored in files), the same technique allows you to write a PLASMA program which runs in place of the interactive "cmd" when the executable is started.
 
 ## Porting to other 6502-based retro systems
 
