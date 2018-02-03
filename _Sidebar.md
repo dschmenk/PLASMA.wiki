@@ -24,6 +24,8 @@
 
 [GamePort Wiring](https://github.com/dschmenk/PLASMA/wiki/Game-Port-Wiring)
 
+[Music Sequencer](https://github.com/dschmenk/PLASMA/wiki/Music-Sequencer)
+
 # Sample Code:
 
 [Hello World](https://github.com/dschmenk/PLASMA/wiki/Hello-World)
@@ -44,7 +46,7 @@
 
 [Chat Client](https://github.com/dschmenk/PLASMA/wiki/Chat-Client-Server)
 
-[MockingBoard/Speaker Music](https://github.com/dschmenk/PLASMA/wiki/Music-Sequencer)
+[MockingBoard/Speaker Music](https://github.com/dschmenk/PLASMA/wiki/Music-Player)
 
 [GamePort SPI](https://github.com/dschmenk/PLASMA/wiki/Game-Port-SPI-SD-FAT)
 
