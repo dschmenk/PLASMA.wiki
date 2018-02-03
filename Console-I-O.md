@@ -18,6 +18,7 @@ const FLASH   = $7F
 
 ```
 conio:keypressed()
+conio:getkey()
 conio:home()
 conio:gotoxy(x, y)
 conio:viewport(left, top, width, height)
@@ -26,6 +27,8 @@ conio:textmode(columns)
 conio:grmode(mix)
 conio:grcolor(color)
 conio:grplot(x, y)
+conio:tone(duration, freq)
+conio:rnd()
 ```
 
 **Source Code:** [`conio.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/conio.pla)
