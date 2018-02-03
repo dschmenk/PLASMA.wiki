@@ -11,6 +11,7 @@ spkrTone(pitch, duration)#0
 spkrPWM(sample, speed, len)#0
 musicPlay(track, rept)#0
 musicStop#0
+musicSequence(yield, backgroundProc)#0
 musicGetKey(yield, backgroundProc)#1
 ```
 
