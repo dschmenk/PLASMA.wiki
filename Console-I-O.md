@@ -9,9 +9,11 @@ A basic library for interacting with the console. Beyond the put* and get* funct
 **Values:**
 
 ```
-const NORMAL  = $FF
-const INVERSE = $3F
-const FLASH   = $7F
+const NORMAL   = $FF
+const INVERSE  = $3F
+const FLASH    = $7F
+const ECHO_ON  = $80
+const ECHO_OFF = $00
 ```
 
 **API:**
@@ -19,6 +21,7 @@ const FLASH   = $7F
 ```
 conio:keypressed()
 conio:getkey()
+conio:echo(state)
 conio:home()
 conio:gotoxy(x, y)
 conio:viewport(left, top, width, height)
