@@ -36,4 +36,4 @@ conio:rnd()
 
 **Source Code:** [`conio.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/conio.pla)
 
-**Sample Source:** [`rpncalc.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/conio.pla)
+**Sample Source:** [`rpncalc.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rpncalc.pla)
