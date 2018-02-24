@@ -20,6 +20,8 @@
 
 [SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
 
+[Joystick](https://github.com/dschmenk/PLASMA/wiki/Joystick-and-Buzz)
+
 [GamePort SPI](https://github.com/dschmenk/PLASMA/wiki/Game-Port-SPI-I-O)
 
 [GamePort Wiring](https://github.com/dschmenk/PLASMA/wiki/Game-Port-Wiring)
