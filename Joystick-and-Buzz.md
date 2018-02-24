@@ -2,7 +2,7 @@ Read both axes of the joystick and simultaneously buzz the speaker. This runs in
 
 **Compatibility:** `II`
 
-**Usage:** [`include inc/joybuzz.plh`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/joybuzz.plh)
+**Usage:** [`include "inc/joybuzz.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/joybuzz.plh)
 
 **Values:**
 ```
