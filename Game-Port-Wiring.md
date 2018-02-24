@@ -2,7 +2,7 @@ A simple library implementing a [Wiring](http://wiring.org.co/) style API for th
 
 **Compatibility:** `II`
 
-**Usage:** [`portio.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/portio.pla)
+**Usage:** [`include inc/portio.plh`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/portio.plh)
 
 **Functions:**
 ```
