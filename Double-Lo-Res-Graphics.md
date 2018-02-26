@@ -28,6 +28,6 @@ dgrLine(buff, x1, y1, x2, y2)#0
 dgrClear(buff, clr)#0
 ```
 
-**Source Code:** [`dgr.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/dgr.pla)
+**Source Code:** [`dgr.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/dgr.pla)
 
 **Sample Source:** [`dgrtest.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/dgrtest.pla)
