@@ -13,5 +13,7 @@ Smaller libraries will export the individual functions and you will call them ju
 The sample code has been subject to even more evolution than the libraries. Some samples look very different than others as the language grew. Looking beyond the inconsistencies, you should find many answers on how to program PLASMA using different features of the Apple 1, II, and ///.
 
 ## PLASMA Internal Architecture:
+
 [PLASMA Byte Code Definitions]()
+
 [PLASMA JIT Compilation Implementation]()
