@@ -1,4 +1,4 @@
-The PLASMA Just-In-Time Compiler is implemented simply as a PLASMA module. Only a few small modifications were required to insert a JIT compiler module into the PLASMA VM and module loader routine. When the PLASMA module loader dynamically loads and links a module, it creates a small stub function in global memory that contains a jump to the VM entrypoint as well as a pointer to the function's byte code, which could exist in auxiliary or extended memory. Different VM entry points expect the byte code to exist in different memory spaces.
+The [PLASMA Just-In-Time Compiler](https://github.com/dschmenk/PLASMA/blob/devel/src/libsrc/apple/jit.pla) is implemented simply as a PLASMA module. Only a few small modifications were required to insert a JIT compiler module into the PLASMA VM and module loader routine. When the PLASMA module loader dynamically loads and links a module, it creates a small stub function in global memory that contains a jump to the VM entrypoint as well as a pointer to the function's byte code, which could exist in auxiliary or extended memory. Different VM entry points expect the byte code to exist in different memory spaces.
 
 The stub has been extended with a per-function call count and a function size value. The maximum size of a byte coded function that can be compiled on the fly is 255 bytes. The maps to a fairly large routine, as the PLASMA byte codes are quite dense. As implemented, the JIT compiler only operates on a machine with 128K or more with byte codes interpreted out of auxiliary/extended memory. A small global memory buffer is pre-allocated for resultant native machine code compilation. When a bytecoded routine has been compiled into native machine code, its stub function is updated to point to the newly minted routine in the global code buffer. All machine coded routines are required to exist in global memory, JIT compiled or otherwise.
 
@@ -12,12 +12,112 @@ The JIT compiler is an optimizing compiler. It attempts to match the native mach
 
 The PLASMA byte codes are even valued only - this helps with the interpretation of the code because nothing has to be shifted to be used as an index into a jump table. The LSBit is used as the optimization fence determined in the previous jump destination tagging.
 
-Byte code functions have branch destinations calculated by the addresses of the byte codes. When compiling, addresses are going to be different due to the number of machine instructions to implement a byte code's function. An address translation buffer converts a byte code address to the resulting machine code buffer address. It is common that an address translation isn't known until later n the compilation process. Instead of holding the translated address, the entry will be a linked list of address awaiting resolution. When an opcode is going to be compiled, the translation buffer is checked for an existing linked list. If found, it traverses the list updating each element with the current native machine code address.
+Byte code functions have branch destinations calculated by the addresses of the byte codes. When compiling, addresses are going to be different due to the number of machine instructions to implement a byte code's function. An address translation buffer converts a byte code address to the resulting machine code buffer address. It is common that an address translation isn't known until later in the compilation process. Instead of holding the translated address, the entry will be a linked list of addresses awaiting resolution. When an opcode is going to be compiled, the translation buffer is checked for an existing linked list. If found, it traverses the list updating each element with the current native machine code address.
 
 The strategy used by the JIT compiler is three-fold. The PLASMA VM is a stack based machine, using a small evaluation stack located in the Zero Page and indexed by the X register. During execution of byte code operations, the X register is incremented and decremented to access values on the top of the evaluation stack. By tracking the pushes and pops to the stack, a Virtual X offset can be added to the stack address. The stack address is effectively adjusted at compile time instead of the X register at runtime, saving many instructions. The tracked Virtual X and the actual X register have to be resolved at certain times: optimization fences and flow-of-control changes.
+
+```
+when opcode
+    ...
+    is $30 // DROP
+        VX++              // INX
+        break
+    ...
+```
+No code is emitted for DROP above.
+```
+    *codeptr = $D095+(VX<<8)         // STA ESTKL,X
+```
+Values written and read from the evaluation stack simply add the Virtual X adjustment.
+
+When the Virtual X register and the actual X register need to be resolved, this function is called:
+```
+codeptr, VX = resolveX(codeptr, VX)
+```
+`resolveX()` always returns 0 for VX.
 
 PLASMA uses a software defined frame stack for local variables. The IFP (Interpreter Frame Pointer) lives in Zero Page and is indexed by the Y register to access up to 256 bytes per call frame. When interpreting byte codes, The Y register does double duty as the Instruction Pointer LSByte and the index to the IFP. When compiling, there is no need to use the Y register as the IP, so it spends most of its time indexing local variables. It also gets set to zero to fill in the MSByte of byte sized memory reads. Interestingly, the local variable referenced most is index zero. The JIT compiler will track the value of Y, trying to keep it at zero if possible. There are many times when the Y value can remain unchanged between byte codes, or thrown away without having to set it to anything.
 
 By far the biggest optimization is caching the TOS (Top-Of-Stack) LSByte in the Accumulator. Stack machines will read and write the stack almost every instruction. PLASMA 2.0 has extended the byte code instruction set to include immediate and memory based operands. This not only helps the efficiency of the byte code interpreter, it greatly improves the quality of the generated machine code from the JIT compiler. The JIT compiler doesn't have to do any analysis on the byte code sequences to combine operations such as LOAD and ADD. All that work was done AOT by the PLASMA compiler, PLASM. Although PLASMA defines a 16 bit architecture, the JIT compiler can be quite effective when dealing with 8 bit memory values. There are operations on the MSByte of the stack that are required, but with careful coding of the compiler the Accumulator can often cache the LSByte between byte code operations.
+
+Here is an example where all three optimizations are in play:
+
+```
+when opcode
+    ...
+    is $64 // LLB - Load Local Byte
+        i++
+        j = ^(bytecode+i) // j = Interpreter Frame Pointer (IFP) offset to local variable
+        if A_IS_TOSL & TOS_DIRTY
+            *codeptr = $D095+(VX<<8)  // STA ESTKL,X
+            codeptr  = codeptr + 2
+        fin
+        VX--                          // DEX
+        if VY <> j
+            *codeptr = $A0+(j<<8)     // LDY #imm
+            codeptr  = codeptr + 2
+            VY       = j
+        fin
+        *codeptr = $E0B1              // LDA (IFP),Y
+        codeptr  = codeptr + 2
+        if VY <> 0
+            *codeptr = $00A0          // LDY #$00
+            codeptr  = codeptr + 2
+            VY       = 0
+        fin
+        *codeptr  = $C094+(VX<<8)     // STY ESTKH,X
+        codeptr   = codeptr + 2
+        A_IS_TOSL = TOS_DIRTY         // STA ESTKL,X
+    break
+```
+The first thing you will see is that a check for the cached TOS is made. If it is `DIRTY`, it needs to be written to the Evaluation Stack since we are going to load a new value from the local frame stack. Then the offset of the local variable is checked against the tracked Virtual Y register. If different, we need to load the Y register with the offset value and update our tracked Virtual Y. Then we can load the local byte value. As it is just a byte value, the MSByte has to be set to zero. Here is where we could either use the Accumulator to write a zero to the MSByte of the Evaluation Stack, or use the Y register. By using the Y register we set it to the useful value of zero. Note that had our local index been zero (a very common case), the Y register would already be zero and no need to reload it. Lastly, the loaded value is kept in the Accumulator without writing it to the Evaluation Stack. It is quite probable that the value will be saved to another variable or used directly in a calculation. In the best case scenario, only two instructions are needed to load a byte value from the first local variable: 'LDA (IFP),Y' and 'STY ESTKH,X'. This assumes Y is already zero and the Accumulator is NOT cacheing the TOS.
+
+Here is a real world example:
+
+```
+B007-   A0 00       LDY   #$00
+B009-   94 BF       STY   ESTKH-1,X
+B00B-   A9 04       LDA   #$04
+B00D-   A0 06       LDY   #$06
+B00F-   91 E0       STA   (IFP),Y
+B011-   A0 01       LDY   #$01
+B013-   B1 E0       LDA   (IFP),Y
+B015-   95 BF       STA   ESTKH-1,X
+B017-   88          DEY
+B018-   B1 E0       LDA   (IFP),Y
+B01A-   A0 07       LDY   #$07
+B01C-   91 E0       STA   (IFP),Y
+B01E-   A0 03       LDY   #$03
+B020-   B1 E0       LDA   (IFP),Y
+B022-   95 BF       STA   ESTKH-1,X
+B024-   88          DEY
+B025-   B1 E0       LDA   (IFP),Y
+```
+This is an actual disassembly from the Apple II code buffer. I've updated the actual Zero Page addresses with their symbolic names. This is some initialization code filling in some local variables. A little further:
+
+```
+B049-   91 E0       STA   (IFP),Y
+B04B-   C8          INY
+B04C-   B5 BF       LDA   ESTKH-1,X
+B04E-   91 E0       STA   (IFP),Y
+B050-   A0 00       LDY   #$00
+B052-   94 BF       STY   ESTKH-1,X
+B054-   A9 CA       LDA   #$CA
+B056-   95 CF       STA   ESTKL-1,X
+B058-   A9 06       LDA   #$06
+B05A-   18          CLC
+B05B-   65 E0       ADC   IFP
+B05D-   95 CE       STA   ESTKL-2,X
+B05F-   A9 00       LDA   #$00
+B061-   65 E1       ADC   IFP+1
+B063-   95 BE       STA   ESTKH-2,X
+B065-   CA          DEX
+B066-   CA          DEX
+B067-   20 64 11    JSR   $1164
+B06A-   B5 D0       LDA   ESTKL,X
+B06C-   8D 17 21    STA   $2117
+B06F-   A0 0D       LDY   #$0D
+```
+Here it is preparing to make a function call with the _address_ of a local variable (the offset is added to the value of the Interpreted Frame Pointer and passed as a parameter). Note that the X register is finally resolved with the Virtual X offset. Had the Virtual X offset not been tracked, there would have been a lot more `INX` and `DEX` instructions sprinkled throughout the code.
 
 Although the 6502 is a very limited resource CPU, the PLASMA JIT compiler puts the available registers to good use throughout the execution of the generated machine code.
