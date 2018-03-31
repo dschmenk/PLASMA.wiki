@@ -70,7 +70,7 @@ when opcode
         A_IS_TOSL = TOS_DIRTY         // STA ESTKL,X
     break
 ```
-The first thing you will see is that a check for the cached TOS is made. If it is `DIRTY`, it needs to be written to the Evaluation Stack since we are going to load a new value from the local frame stack. Then the offset of the local variable is checked against the tracked Virtual Y register. If different, we need to load the Y register with the offset value and update our tracked Virtual Y. Then we can load the local byte value. As it is just a byte value, the MSByte has to be set to zero. Here is where we could either use the Accumulator to write a zero to the MSByte of the Evaluation Stack, or use the Y register. By using the Y register we set it to the useful value of zero. Note that had our local index been zero (a very common case), the Y register would already be zero and no need to reload it. Lastly, the loaded value is kept in the Accumulator without writing it to the Evaluation Stack. It is quite probable that the value will be saved to another variable or used directly in a calculation. In the best case scenario, only two instructions are needed to load a byte value from the first local variable: 'LDA (IFP),Y' and 'STY ESTKH,X'. This assumes Y is already zero and the Accumulator is NOT cacheing the TOS.
+The first thing you will see is that a check for the cached TOS is made. If it is `DIRTY`, it needs to be written to the Evaluation Stack since we are going to load a new value from the local frame stack. Then the offset of the local variable is checked against the tracked Virtual Y register. If different, we need to load the Y register with the offset value and update our tracked Virtual Y. Then we can load the local byte value. As it is just a byte value, the MSByte has to be set to zero. Here is where we could either use the Accumulator to write a zero to the MSByte of the Evaluation Stack, or use the Y register. By using the Y register we set it to the useful value of zero. Note that had our local index been zero (a very common case), the Y register would already be zero and no need to reload it. Lastly, the loaded value is kept in the Accumulator without writing it to the Evaluation Stack. It is quite probable that the value will be saved to another variable or used directly in a calculation. In the best case scenario, only two instructions are needed to load a byte value from the first local variable: `LDA (IFP),Y` and `STY ESTKH,X`. This assumes Y is already zero and the Accumulator is NOT cacheing the TOS.
 
 Here is a real world example:
 
@@ -119,5 +119,52 @@ B06C-   8D 17 21    STA   $2117
 B06F-   A0 0D       LDY   #$0D
 ```
 Here it is preparing to make a function call with the _address_ of a local variable (the offset is added to the value of the Interpreted Frame Pointer and passed as a parameter). Note that the X register is finally resolved with the Virtual X offset. Had the Virtual X offset not been tracked, there would have been a lot more `INX` and `DEX` instructions sprinkled throughout the code.
+
+Here are the results from the first test of the JIT compiler using the AOT PLASMA compiler, PLASM, as the test case. It is the largest and most sophisticated PLASMA program available. It is also easy to measure the time taken to complete a task. The first version of the JIT compiler had three run-time tunable parameters, and one that required a rebuild. The three tunable parameters were: Initialization Warmup Call Count, Per-Function Call Count, Maximum Function Size. The Warmup Count simply counted down all the calls through the VM's JIT entry point until it reached zero. Then, it would count down the Per-Function Call Count until that reached zero at which point the VM would call the JIT compiler for that function. Only functions that were smaller or equal to the Maximum Function Size were ever passed to the VM's JIT entry point. The last parameter is the size of the code buffer used to compile the byte code into machine code. If it isn't big enough, some byte code function candidates won't be able to be compiled, impacting potential performance.
+
+The following tests were made by timing the entire compilation process, including the loading and dynamically linking of the PLASM compiler. This time and the I/O overhead was the same regardless of test and probably took up about 7 seconds of the test time.
+
+**Test: `+PLASM SIEVE.PLA`**
+
+**Baseline Interpreted PLASMA VM: `18.81 seconds`**
+
+### Elapsed Time for Maximum Size = 256 and Code Buffer = 6KBytes
+| Warmup Count | Call Count  |  1  |  8  | 16  | 32  | 64  | 96
+|:------------:|:-----------:|-----|-----|-----|-----|-----|-----
+|       0      |             |24.48|20.70|19.45|17.14|16.91|17.78
+|      32      |             |24.23|20.30|19.43|17.17|16.91|17.83
+|      64      |             |24.51|20.70|19.56|17.35|17.28|
+|     128      |             |24.54|20.54|19.77|17.50|17.19|
+|    1024      |             |25.51|21.23|20.12|19.36|
+
+With the first round of test, one thing became very apparent: the Warmup Count didn't contribute anything worthwhile.
+For the rest of the tests, Warmup Count was set to zero. Then, the Maximum Size was adjusted to se how that affected times:
+
+### Elapsed Time for Warmup Count = 0 and Code Buffer = 6KBytes
+| Max Size | Call Count |  1  | 32  | 64  | 96
+|:--------:|:-----------|-----|-----|-----|-----
+|    128   |            |22.80|17.10|16.97|17.76
+|     64   |            |     |19.70|19.28|19.25
+
+It looks like Max Size of 128 is about the same as 255, so in search of a minima, I iterated through a range of Call Counts from 40 to 56:
+
+### Elapsed Time for Warmup Count = 0, Max Size = 128 and Code Buffer = 6KBytes
+| Call Count | 40  | 44  | 45  | 46  | 48  | 50  | 52  | 56
+|:-----------|-----|-----|-----|-----|-----|-----|-----|-----
+|            |16.56|16.48|16.44|16.51|16.56|16.65|16.73|16.57
+
+I rebuilt the VM with a 4K code buffer and re-ran many of the test cases. The result was the same across the board, so the 4K code buffer was sufficient for JIT compiling the PLASM compiler test case.
+
+The last test was to compile a much more substantial PLASMA source code program with PLASM and measure the overall time. The RPNCALC.PLA program was used to time the baseline, 6K JIT and 4K JIT VMs.
+
+**Test: `+PLASM RPNCALC.PLA`**
+
+**Baseline Interpreted PLASMA VM: `217.48 seconds`**
+
+**PLASMA 6K Code Buffer JIT VM: `117.92 seconds`**
+
+**PLASMA 4K Code Buffer JIT VM: `119.02 seconds`**
+
+With these results, I made one change to the JIT VM: I removed the Warmup Count altogether. It cleaned up the VM's JIT entry point nicely. A 4K code buffer is pre-allocated and the default Call Count is 45. I left the Maximum Size at 255 for now.
 
 Although the 6502 is a very limited resource CPU, the PLASMA JIT compiler puts the available registers to good use throughout the execution of the generated machine code.
