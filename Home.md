@@ -16,4 +16,4 @@ The sample code has been subject to even more evolution than the libraries. Some
 
 [PLASMA Byte Code Definitions]()
 
-[PLASMA JIT Compilation Implementation]()
+[PLASMA JIT Compilation Implementation](https://github.com/dschmenk/PLASMA/wiki/PLASMA-JIT-Compiler-Implementation)
