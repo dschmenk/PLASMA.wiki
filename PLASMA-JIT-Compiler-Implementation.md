@@ -96,7 +96,7 @@ B025-   B1 E0       LDA   (IFP),Y
 This is an actual disassembly from the Apple II code buffer. I've updated the actual Zero Page addresses with their symbolic names. This is some initialization code filling in local variables. A little further:
 
 ```
-B049-   91 E0       STA   (IFP),Y
+B049-   91 E0       STA   ($IFP),Y
 B04B-   C8          INY
 B04C-   B5 BF       LDA   ESTKH-1,X
 B04E-   91 E0       STA   (IFP),Y
@@ -108,15 +108,15 @@ B058-   A9 06       LDA   #$06
 B05A-   18          CLC
 B05B-   65 E0       ADC   IFP
 B05D-   95 CE       STA   ESTKL-2,X
-B05F-   A9 00       LDA   #$00
-B061-   65 E1       ADC   IFP+1
-B063-   95 BE       STA   ESTKH-2,X
+B05F-   98          TYA
+B060-   65 E1       ADC   IFP+1
+B062-   95 BE       STA   ESTKH-2,X
+B064-   CA          DEX
 B065-   CA          DEX
-B066-   CA          DEX
-B067-   20 64 11    JSR   $1164
-B06A-   B5 D0       LDA   ESTKL,X
-B06C-   8D 17 21    STA   $2117
-B06F-   A0 0D       LDY   #$0D
+B066-   20 64 11    JSR   $1164
+B069-   B5 D0       LDA   ESTKL,X
+B06B-   8D 17 21    STA   $2117
+B06E-   A0 0D       LDY   #$0D
 ```
 Here it is preparing to make a function call with the _address_ of a local variable (the offset is added to the value of the Interpreted Frame Pointer and passed as a parameter). Note that the X register is finally resolved with the Virtual X offset. Had the Virtual X offset not been tracked, there would have been a lot more `INX` and `DEX` instructions sprinkled throughout the code.
 
