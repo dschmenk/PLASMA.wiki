@@ -101,7 +101,7 @@ B025-   B1 E0       LDA   (IFP),Y
 This is an actual disassembly from the Apple II code buffer. I've updated the actual Zero Page addresses with their symbolic names. This is some initialization code filling in local variables. A little further:
 
 ```
-B049-   91 E0       STA   ($IFP),Y
+B049-   91 E0       STA   (IFP),Y
 B04B-   C8          INY
 B04C-   B5 BF       LDA   ESTKH-1,X
 B04E-   91 E0       STA   (IFP),Y
