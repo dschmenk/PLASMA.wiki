@@ -75,6 +75,11 @@ The first thing you will see is that a check for the cached TOS is made. If it i
 Here is a real world example:
 
 ```
+ESTKH = MSB OF EVALUATION STACK IN ZERO PAGE
+ESTKL = LSB OF EVALUATION STACK IN ZERO PAGE
+IFP   = INTERPRETER FRAME POINTER (FOR LOCAL VARIABLES)
+```
+```
 B007-   A0 00       LDY   #$00
 B009-   94 BF       STY   ESTKH-1,X
 B00B-   A9 04       LDA   #$04
