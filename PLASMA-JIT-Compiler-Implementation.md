@@ -129,8 +129,9 @@ The following tests were made by timing the entire compilation process, includin
 **Baseline Interpreted PLASMA VM: `18.81 seconds`**
 
 ### Elapsed Time for Maximum Size = 256 and Code Buffer = 6KBytes
-| Warmup Count | Call Count  |  1  |  8  | 16  | 32  | 64  | 96
+|              | Call Count  |  1  |  8  | 16  | 32  | 64  | 96
 |:------------:|:-----------:|-----|-----|-----|-----|-----|-----
+| Warmup Count
 |       0      |             |24.48|20.70|19.45|17.14|16.91|17.78
 |      32      |             |24.23|20.30|19.43|17.17|16.91|17.83
 |      64      |             |24.51|20.70|19.56|17.35|17.28|
@@ -141,8 +142,9 @@ With the first round of test, one thing became very apparent: the Warmup Count d
 For the rest of the tests, Warmup Count was set to zero. Then, the Maximum Size was adjusted to se how that affected times:
 
 ### Elapsed Time for Warmup Count = 0 and Code Buffer = 6KBytes
-| Max Size | Call Count |  1  | 32  | 64  | 96
+|          | Call Count |  1  | 32  | 64  | 96
 |:--------:|:-----------|-----|-----|-----|-----
+| Max Size
 |    128   |            |22.80|17.10|16.97|17.76
 |     64   |            |     |19.70|19.28|19.25
 
