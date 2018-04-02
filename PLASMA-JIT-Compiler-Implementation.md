@@ -143,8 +143,8 @@ The following tests were made by timing the entire compilation process, includin
 |     128      |             |24.54|20.54|19.77|17.50|17.19|
 |    1024      |             |25.51|21.23|20.12|19.36|
 
-With the first round of test, one thing became very apparent: the Warmup Count didn't contribute anything worthwhile.
-For the rest of the tests, Warmup Count was set to zero. Then, the Maximum Size was adjusted to se how that affected times:
+With the first round of testing, one thing became very apparent: the Warmup Count didn't contribute anything worthwhile.
+For the rest of the tests, Warmup Count was set to zero. Then, the Maximum Size was adjusted to see how that affected times:
 
 ### Elapsed Time for Warmup Count = 0 and Code Buffer = 6KBytes
 |          | Call Count |  1  | 32  | 64  | 96
