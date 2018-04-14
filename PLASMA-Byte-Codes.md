@@ -89,3 +89,7 @@ NOS: Next On Stack value (TOS-1)
 | $BC     | IDXAB     | INDeX word by Absolute Byte             | TOS + MEM[ADDR] * 2 ==> TOS
 | $BE     | IDXAW     | INDeX word by Absolute Word             | TOS + MEM[ADDR] * 2 ==> TOS
 | $C0     | NATV      | back to in-line NATiVe code             | JUMP (IP)
+
+Bytecode interpreters: [6502](https://github.com/dschmenk/PLASMA/blob/master/src/vmsrc/apple/plvm02.s), [65802](https://github.com/dschmenk/PLASMA/blob/master/src/vmsrc/apple/plvm802.s)
+
+Bytecode compilers: [6502](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/jitcore.pla), [65802](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/jit16core.pla)
