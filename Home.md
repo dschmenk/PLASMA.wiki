@@ -14,6 +14,6 @@ The sample code has been subject to even more evolution than the libraries. Some
 
 ## PLASMA Internal Architecture:
 
-[PLASMA Byte Code Definitions]()
+[PLASMA Byte Code Definitions](https://github.com/dschmenk/PLASMA/wiki/PLASMA-Byte-Codes)
 
 [PLASMA JIT Compilation Implementation](https://github.com/dschmenk/PLASMA/wiki/PLASMA-JIT-Compiler-Implementation)
