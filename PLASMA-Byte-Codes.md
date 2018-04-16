@@ -14,7 +14,7 @@ NOS: Next On Stack value (TOS-1)
 | $26     | LA        | Load Address                            | ABSOLUTE ADDR ==> TOS
 | $28     | LLA       | Load Local Address                      | LOCAL ADDR ==> TOS
 | $2A     | CB        | Constant Byte                           | CONSTANT BYTE ==> TOS
-| $2C     | CB        | Constant Word                           | CONSTANT WORD ==> TOS
+| $2C     | CW        | Constant Word                           | CONSTANT WORD ==> TOS
 | $2E     | CS        | Constant String                         | STRING ADDR ==> TOS
 | $30     | DROP      | DROP top value                          | TOS ==>
 | $32     | DROP2     | DROP top 2 values                       | NOS, TOS ==>
