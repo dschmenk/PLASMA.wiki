@@ -54,7 +54,7 @@
 
 # Language:
 
-[Installation Guide]()
+[Installation Guide](https://github.com/dschmenk/PLASMA/wiki/Installation-Guide)
 
 [Tutorial](https://github.com/dschmenk/PLASMA#tutorial)
 
