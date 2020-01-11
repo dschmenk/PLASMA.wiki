@@ -50,7 +50,7 @@ After the copying is done, insert the PLASMA2-DEM floppy in the drive and type:
 ```
 The system is now installed.
 
-## Apple II 800K image
+## Apple II 800K disk image
 There is a 800K disk image, `PLASMA.2mg`, that has a full, bootable installation of PLASMA and the EDASM assembler. This makes for a complete development environment. It can be booted as-is, or copied en-mass to fixed disk.
 
 ## Apple /// boot floppy
