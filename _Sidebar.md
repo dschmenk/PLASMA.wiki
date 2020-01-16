@@ -17,7 +17,7 @@
 
 [TYPE files](https://github.com/dschmenk/PLASMA/wiki/TYPE-file)
 
-[NEWDIR]
+[NEWDIR](https://github.com/dschmenk/PLASMA/wiki/NEWDIR)
 
 [ZIP]
 
