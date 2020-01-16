@@ -15,7 +15,7 @@
 
 [DELete files](https://github.com/dschmenk/PLASMA/wiki/DELete-fles)
 
-[TYPE files]
+[TYPE files](https://github.com/dschmenk/PLASMA/wiki/TYPE-file)
 
 [NEWDIR]
 
