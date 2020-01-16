@@ -72,7 +72,7 @@
 
 [PLASM compiler](https://github.com/dschmenk/PLASMA/wiki/PLASM-compiler)
 
-[Trivial FTP Daemon]
+[Trivial FTP Daemon](https://github.com/dschmenk/PLASMA/wiki/Trivial-FTP-Daemon)
 
 [CATalog files]
 
