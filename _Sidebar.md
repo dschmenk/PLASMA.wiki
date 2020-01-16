@@ -65,3 +65,23 @@
 [Porting Guide](https://github.com/dschmenk/PLASMA/wiki/Porting-Guide)
 
 [Links](https://github.com/dschmenk/PLASMA#links)
+
+# Tools and Utilities
+
+[code/text EDitor]
+
+[PLASM compiler]
+
+[Trivial FTP Daemon]
+
+[CATalog files]
+
+[COPY files]
+
+[REName files]
+
+[DELete files]
+
+[TYPE files]
+
+[NEWDIR]
