@@ -76,7 +76,7 @@
 
 [CATalog files]
 
-[COPY files]
+[COPY files](https://github.com/dschmenk/PLASMA/wiki/COPY-files)
 
 [REName files]
 
