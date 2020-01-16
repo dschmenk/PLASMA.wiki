@@ -7,7 +7,7 @@
 
 [Trivial FTP Daemon](https://github.com/dschmenk/PLASMA/wiki/Trivial-FTP-Daemon)
 
-[CATalog files]
+[CATalog files](https://github.com/dschmenk/PLASMA/wiki/CATalog-files)
 
 [COPY files](https://github.com/dschmenk/PLASMA/wiki/COPY-files)
 
