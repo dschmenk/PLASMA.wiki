@@ -19,7 +19,7 @@
 
 [NEWDIR](https://github.com/dschmenk/PLASMA/wiki/NEWDIR)
 
-[ZIP]
+[ZIP](https://github.com/dschmenk/PLASMA/wiki/ZIP)
 
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
