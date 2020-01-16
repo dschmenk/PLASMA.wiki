@@ -70,7 +70,7 @@
 
 [code/text EDitor](https://github.com/dschmenk/PLASMA/wiki/code-text-Editor)
 
-[PLASM compiler]
+[PLASM compiler](https://github.com/dschmenk/PLASMA/wiki/PLASM-compiler)
 
 [Trivial FTP Daemon]
 
