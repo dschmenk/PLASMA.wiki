@@ -1,4 +1,24 @@
 # [Home](https://github.com/dschmenk/PLASMA/wiki)
+# Tools and Utilities:
+
+[code/text EDitor](https://github.com/dschmenk/PLASMA/wiki/code-text-Editor)
+
+[PLASM compiler](https://github.com/dschmenk/PLASMA/wiki/PLASM-compiler)
+
+[Trivial FTP Daemon](https://github.com/dschmenk/PLASMA/wiki/Trivial-FTP-Daemon)
+
+[CATalog files]
+
+[COPY files](https://github.com/dschmenk/PLASMA/wiki/COPY-files)
+
+[REName files]
+
+[DELete files]
+
+[TYPE files]
+
+[NEWDIR]
+
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
 
@@ -65,23 +85,3 @@
 [Porting Guide](https://github.com/dschmenk/PLASMA/wiki/Porting-Guide)
 
 [Links](https://github.com/dschmenk/PLASMA#links)
-
-# Tools and Utilities:
-
-[code/text EDitor](https://github.com/dschmenk/PLASMA/wiki/code-text-Editor)
-
-[PLASM compiler](https://github.com/dschmenk/PLASMA/wiki/PLASM-compiler)
-
-[Trivial FTP Daemon](https://github.com/dschmenk/PLASMA/wiki/Trivial-FTP-Daemon)
-
-[CATalog files]
-
-[COPY files](https://github.com/dschmenk/PLASMA/wiki/COPY-files)
-
-[REName files]
-
-[DELete files]
-
-[TYPE files]
-
-[NEWDIR]
