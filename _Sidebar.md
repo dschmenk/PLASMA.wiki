@@ -40,6 +40,8 @@
 
 [Double LoRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Graphics)
 
+[LoRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Lo-Res-Graphics-Library)
+
 [SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
 
 [Joystick](https://github.com/dschmenk/PLASMA/wiki/Joystick-and-Buzz)
