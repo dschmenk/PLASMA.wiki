@@ -11,13 +11,15 @@
 
 [COPY files](https://github.com/dschmenk/PLASMA/wiki/COPY-files)
 
-[REName files]
+[REName files](https://github.com/dschmenk/PLASMA/wiki/REName-files)
 
 [DELete files]
 
 [TYPE files]
 
 [NEWDIR]
+
+[ZIP]
 
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
