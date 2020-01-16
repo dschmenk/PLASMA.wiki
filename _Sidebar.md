@@ -66,9 +66,9 @@
 
 [Links](https://github.com/dschmenk/PLASMA#links)
 
-# Tools and Utilities
+# Tools and Utilities:
 
-[code/text EDitor]
+[code/text EDitor](https://github.com/dschmenk/PLASMA/wiki/code-text-Editor)
 
 [PLASM compiler]
 
