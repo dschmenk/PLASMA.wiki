@@ -13,7 +13,7 @@
 
 [REName files](https://github.com/dschmenk/PLASMA/wiki/REName-files)
 
-[DELete files]
+[DELete files](https://github.com/dschmenk/PLASMA/wiki/DELete-fles)
 
 [TYPE files]
 
