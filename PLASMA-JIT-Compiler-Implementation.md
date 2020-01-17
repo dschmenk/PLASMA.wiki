@@ -172,6 +172,6 @@ The last test was to compile a much more substantial PLASMA source code program 
 
 **PLASMA 4K Code Buffer JIT VM: `119.02 seconds`**
 
-With these results, I made one change to the JIT VM: I removed the Warmup Count altogether. It cleaned up the VM's JIT entry point nicely. A 4K code buffer is pre-allocated and the default Call Count is 32. I put the Maximum Size at 96.
+With these results, I made one change to the JIT VM: I removed the Warmup Count altogether. It cleaned up the VM's JIT entry point nicely. A 4K code buffer is pre-allocated and the default Call Count is 36. I put the Maximum Size at 96.
 
 Although the 6502 is a very limited resource CPU, the PLASMA JIT compiler puts the available registers to good use throughout the execution of the generated machine code.
