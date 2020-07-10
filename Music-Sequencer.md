@@ -15,6 +15,6 @@ musicSequence(yield, backgroundProc)#0
 musicGetKey(yield, backgroundProc)#1
 ```
 
-**Source Code:** [`sndseq.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/sndseq.pla)
+**Source Code:** [`sndseq.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/sndseq.pla)
 
 **Sample Source:** [`playseq.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/playseq.pla)
