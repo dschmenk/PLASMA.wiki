@@ -3,4 +3,3 @@ ROGUE is one of the oldest computer game genres. [It has a long history, dating 
 # [rogue.pla](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rogue.pla)
 # [rogue.map.pla](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rogue.map.pla)
 # [rogue.combat.pla](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rogue.combat.pla)
-# [rogue.io.pla](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/rogue.io.pla)
