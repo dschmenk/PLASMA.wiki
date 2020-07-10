@@ -14,4 +14,4 @@ analogRead(pin)
 delay(time)#0
 ```
 
-**Source Code:** [`portio.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/portio.pla)
+**Source Code:** [`portio.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/portio.pla)
