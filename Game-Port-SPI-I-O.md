@@ -34,9 +34,9 @@ spiDelay(time)
 spiReady()
 ```
 
-**Source Code:** [`spiport.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/spiport.pla)
+**Source Code:** [`spiport.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/spiport.pla)
 
-**Sample Source:** [`sdfat.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/sdfat.pla)
+**Sample Source:** [`sdfat.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/sdfat.pla)
 
 ***
 
