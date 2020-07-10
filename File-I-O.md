@@ -65,6 +65,6 @@ fileio:readblock(unit, buf, block)
 fileio:writeblock(unit, buf, block)
 ```
 
-**Source Code:** [`fileio.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fileio.pla)
+**Source Code:** [`fileio.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/fileio.pla)
 
 **Sample Source:** [`sane.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/sane.pla), [`httpd.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/httpd.pla)
