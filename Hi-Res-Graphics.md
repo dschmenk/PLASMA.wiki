@@ -26,6 +26,6 @@ hgrColor(clr)#0
 hgrClear(buff, clr)#0
 ```
 
-**Source Code:** [`hgr.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/hgr.pla)
+**Source Code:** [`hgrlib.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/hgrlib.pla)
 
 **Sample Source:** [`hgrtest.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/hgrtest.pla)
