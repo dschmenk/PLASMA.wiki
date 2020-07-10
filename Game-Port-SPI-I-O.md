@@ -45,7 +45,7 @@ A wiring style library allows for controlling the I/O pins on the Arduino. Acces
 
 **Compatibility:** `II`
 
-**Usage:** [`include "inc/wireio.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/wireio.plh)
+**Usage:** [`include "inc/spiport.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/spiport.plh)
 
 **Values:**
 
