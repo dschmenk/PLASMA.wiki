@@ -128,6 +128,6 @@ sdFAT:isDir
 sdFAT:isFile
 ```
 
-**Source Code:** [`sdfat.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/sdfat.pla)
+**Source Code:** [`sdfat.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/sdfat.pla)
 
-**Sample Source:** [`fatcat.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatcat.pla), [`fatget`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatget.pla), [`fatput.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatput.pla), [`fatreaddsk.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatreaddsk.pla), [`fatwritedsk.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatwritedsk.pla)
+**Sample Source:** [`fatcat.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatcat.pla), [`fatget.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatget.pla), [`fatput.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatput.pla), [`fatreaddsk.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatreaddsk.pla), [`fatwritedsk.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/fatwritedsk.pla)
