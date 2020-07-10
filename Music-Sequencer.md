@@ -2,7 +2,7 @@ Music sequences can be translated from standard MIDI files into a format playabl
 
 **Compatibility:** `II`
 
-**Usage:** [`include "inc/sndseq.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/sndseq.pla)
+**Usage:** [`include "inc/sndseq.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/inc/sndseq.plh)
 
 **Functions:**
 
