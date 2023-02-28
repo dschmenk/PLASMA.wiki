@@ -6,6 +6,12 @@
 
 **Usage:** [`include "inc/fiber.plh"`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fiber.pla)
 
+**Values:**
+
+```
+byte fbrCount
+```
+
 **Functions:**
 
 ```
@@ -16,12 +22,6 @@ fbrStart(defaddr, param)
 fbrYield()#0
 fbrHalt()#0
 fbrResume(fid)#0
-```
-
-**Variables:**
-
-```
-byte fbrCount
 ```
 
 **Source Code:** [`fiber.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/fiber.pla)
