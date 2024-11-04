@@ -38,6 +38,8 @@
 
 [Long Jump](https://github.com/dschmenk/PLASMA/wiki/Long-Jump)
 
+[Double Color HiRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Double-Color-Hires-Graphics)
+
 [HiRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Hi-Res-Graphics)
 
 [Double LoRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Graphics)
