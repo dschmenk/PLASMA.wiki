@@ -46,6 +46,8 @@
 
 [LoRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Lo-Res-Graphics-Library)
 
+[32 Bit Integers](https://github.com/dschmenk/PLASMA/wiki/32-Bit-Integers)
+
 [SANE Floating Point](https://github.com/dschmenk/PLASMA/wiki/SANE-Floating-Point)
 
 [Joystick](https://github.com/dschmenk/PLASMA/wiki/Joystick-and-Buzz)
@@ -67,6 +69,8 @@
 [Double LoRes Test](https://github.com/dschmenk/PLASMA/wiki/Double-Lo-Res-Test)
 
 [HiRes Test](https://github.com/dschmenk/PLASMA/wiki/Hi-Res-Test)
+
+[Double Color HiRes Test](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/dcgrtest.pla)
 
 [ROGUE](https://github.com/dschmenk/PLASMA/wiki/ROGUE)
 
