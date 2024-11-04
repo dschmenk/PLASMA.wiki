@@ -2,7 +2,13 @@ Useful functions to make drawing on the double color hi-res screen much easier.
 
 **Compatibility:** `128K //e, //c`
 
-**Usage:** [`include "inc/dcgr.plh"`](), [`include "inc/dcgrutils.plh"`]()
+***
+
+### Drawing Primitives
+
+Basic operations for drawing into screen and memory buffers
+
+**Usage:** [`include "inc/dcgr.plh"`]()
 
 **Values:**
 ```
@@ -56,6 +62,38 @@ dcgrSurfMem(op, memh, memptr, memspan)#0
 dcgrMode(mode)#1
 ```
 
-**Source Code:** [`dcgrlib.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/dcgrlib.pla), [`dcgrutils.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/dcgrutils.pla)
+**Source Code:** [`dcgrlib.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/dcgrlib.pla)
+
+**Sample Source:** [`dcgrtest.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/dcgrtest.pla)
+
+***
+
+### Utilities
+
+Handy utilities for working with DCGR images
+
+**Usage:** [`include "inc/dcgrutils.plh"`]()
+
+**Values:**
+```
+const FONT_WIDE = 0
+const FONT_THIN = 1
+```
+
+**Functions:**
+
+```
+dcgrAllocBl7Mem(w, h)#2
+dcgrStr(x, y, strptr)#0
+dcgrBoldStr(clr, x, y, strptr)#0
+dcgrFont(font)#0
+dcgrRect(x, y, w, h)#0
+spriteRead(filestr)#5
+spriteWrite(filestr, xorg, yorg, width, height, sprptr)#1
+screenRead(filestr)#1
+screenWrite(filestr)#1
+```
+
+**Source Code:** [`dcgrutils.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/dcgrutils.pla)
 
 **Sample Source:** [`dcgrtest.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/dcgrtest.pla)
