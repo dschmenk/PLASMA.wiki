@@ -3,6 +3,7 @@ Useful functions to make drawing on the double color hi-res screen much easier.
 **Compatibility:** `128K //e, //c`
 
 **Usage:** [`include "inc/dcgr.plh"`](), [`include "inc/dcgrutils.plh"`]()
+
 **Values:**
 ```
 const DST_SCREEN    = 0
