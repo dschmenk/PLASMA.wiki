@@ -62,7 +62,7 @@ dcgrScrBl7(x7, y, w7, h)#0
 dcgrMemBl7(x7, y, w7, h, memptr, memspan)#0
 dcgrClearBl7(x7, y, w7, h)#0
 dcgrTiles(x7, y8, strptr, strlen, tileset)#0
-dcgrMemBl7Tile(x7, y, tileptr, memptr, memspan)#0
+dcgrMemBl7Tile(x7, y, memptr, memspan, tileptr)#0
 dcgrVLB#0
 dcgrOp(op)#0
 dcgrSurfScr(op)#0
