@@ -78,7 +78,7 @@ dcgrMode(mode)#1
 
 ### Utilities
 
-Handy utilities for working with DCGR images
+Handy utility functions for working with DCGR fonts and images
 
 **Usage:** [`include "inc/dcgrutils.plh"`]()
 
