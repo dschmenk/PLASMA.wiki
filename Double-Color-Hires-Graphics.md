@@ -16,7 +16,7 @@ The utility library includes routine to read and write sprite pixmap images crea
 
 Basic operations for drawing into screen and memory buffers
 
-**Usage:** [`include "inc/dcgr.plh"`]()
+**Usage:** [`include "inc/dcgrlib.plh"`]()
 
 **Values:**
 ```
