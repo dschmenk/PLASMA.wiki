@@ -6,18 +6,18 @@ with `spritefile` being the optional startup sprite file. Otherwise a blank, i.e
 
 ## Interactive Keys
 
-* Up arrow - move cursor up
-* Down arrow - move cursor down
-* Right arrow - move cursor right
-* Left arrow - move cursor left
-* Spacebar - plot pixel in current color
-* + - cycle current color up
-* - - cycle current color down
-* H - flip horizontally
-* V - flip vertically
-* T - test sprite on DCGR screen (press any key to return to editor)
-* B - bounce sprite on DCGR screen (press any key to return to editor)
-* ESC - Escape to command line file operations
+* Up arrow = move cursor up
+* Down arrow = move cursor down
+* Right arrow = move cursor right
+* Left arrow = move cursor left
+* Spacebar = plot pixel in current color
+* \+ = cycle current color up
+* \- = cycle current color down
+* H = flip horizontally
+* V = flip vertically
+* T = test sprite on DCGR screen (press any key to return to editor)
+* B = bounce sprite on DCGR screen (press any key to return to editor)
+* ESC = Escape to command line file operations
 
 ## Command Line
 
