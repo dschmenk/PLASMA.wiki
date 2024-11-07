@@ -6,6 +6,8 @@ with `spritefile` being the optional startup sprite file. Otherwise a blank, i.e
 
 The DCGR library uses the first grey value, `GREY 1 = $05` as the transparency value. On most emulators and the //gs, it will display as the darker grey, even though both greys look the same on a composite color monitor.
 
+If you move the cursor over a pixel that is the same color as the current color, the cursor may seem to disappear. Simply cycle the current color up or down to discover where the cursor is.
+
 ## Interactive Keys
 
 * Up arrow = move cursor up
