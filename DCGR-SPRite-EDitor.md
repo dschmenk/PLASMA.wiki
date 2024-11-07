@@ -36,3 +36,5 @@ Again, if no spritefile is given the current name will be used. To return to the
 Q
 ```
 Will quite the editor and return to the PLASMA command line interface.
+
+When reading in a sprite, the editor will attempt to center the sprite on the screen. If you happen to need more space on the edge of your sprite but are running out of room, try writing the sprite out and reading it back in.
