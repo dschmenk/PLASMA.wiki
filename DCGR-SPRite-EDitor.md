@@ -33,7 +33,7 @@ If no spritefile is given, the current file will be re-read. To write a sprite f
 ```
 W [spritefile]
 ```
-Again, if no spritefile is given the current name will be used. To return to the editing screen, just press 'RETURN'.
+Again, if no spritefile is given the current name will be used. To return to the editing screen, just press `RETURN`.
 ```
 Q
 ```
