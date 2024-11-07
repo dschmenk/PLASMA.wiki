@@ -21,6 +21,8 @@
 
 [ZIPCHIP](https://github.com/dschmenk/PLASMA/wiki/ZIPCHIP)
 
+[DCGR SPRite EDitor](https://github.com/dschmenk/PLASMA/wiki/DCGR-SPRite-EDitor)
+
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
 
