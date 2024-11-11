@@ -33,7 +33,14 @@ If no spritefile is given, the current file will be re-read. To write a sprite f
 ```
 W [spritefile]
 ```
-Again, if no spritefile is given the current name will be used. To return to the editing screen, just press `RETURN`.
+Again, if no spritefile is given the current name will be used.
+
+GREASY frame files can be imported. Each file holds a number of frame so include the frame number to extract after the comma. To subsequently import another frame from the given frame set, just use the comma and frame number:
+```
+G [framefile],framenum
+```
+
+To return to the editing screen, just press `RETURN`.
 ```
 Q
 ```
