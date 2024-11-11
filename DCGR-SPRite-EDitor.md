@@ -40,6 +40,11 @@ GREASY frame files can be imported. Each file holds a number of frame so include
 G [framefile],framenum
 ```
 
+Catalog the files in the current directory or optional path:
+```
+C [path]
+```
+
 To return to the editing screen, just press `RETURN`.
 ```
 Q
