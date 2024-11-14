@@ -2,7 +2,7 @@ These pages are for documenting and discussing the libraries, sample code, and i
 
 ## Installation Guide:
 
-PLASMA 2.0 has grown significantly from version 1. Follow the [Installation Guide](https://github.com/dschmenk/PLASMA/wiki/Installation-Guide) for setup.
+PLASMA 2 has grown significantly from version 1. Follow the [Installation Guide](https://github.com/dschmenk/PLASMA/wiki/Installation-Guide) for setup.
 
 ## PLASMA Libraries:
 
