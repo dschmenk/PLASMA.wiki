@@ -97,6 +97,10 @@ dcgrStr(x, y, strptr)#0
 dcgrBoldStr(clr, x, y, strptr)#0
 dcgrFont(font)#0
 dcgrRect(x, y, w, h)#0
+dcgrGetPixMap(x, y, w, h)#1
+dcgrEncPixMap(w, h, pixmap, rlemap)#1
+dhgrSet(dhx, y)#0
+dhgrUnset(dhx, y)#0
 spriteRead(filestr)#5
 spriteWrite(filestr, xorg, yorg, width, height, sprptr)#1
 screenRead(filestr)#1
