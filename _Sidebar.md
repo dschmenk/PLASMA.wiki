@@ -1,7 +1,7 @@
 # [Home](https://github.com/dschmenk/PLASMA/wiki)
 # Environment:
 
-[Command Line & System Environment](https://github.com/dschmenk/PLASMA/wiki/Conmand-Line-&-System-Environment-(CMDSYS))
+[Command Line & System Environment](https://github.com/dschmenk/PLASMA/wiki/Command-Line-&-System-Environment-(CMDSYS))
 
 # Tools and Utilities:
 
