@@ -1,4 +1,8 @@
 # [Home](https://github.com/dschmenk/PLASMA/wiki)
+# Environment
+
+[CMDSYS](https://github.com/dschmenk/PLASMA/wiki/Conmand-Line-&-System-Environment-(CMDSYS))
+
 # Tools and Utilities:
 
 [code/text EDitor](https://github.com/dschmenk/PLASMA/wiki/code-text-Editor)
