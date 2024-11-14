@@ -52,7 +52,8 @@ const CLR_WHITE     = 15
 
 ```
 dcgrColor(c)#0
-dcgrPlot(x, y)#0
+dcgrPixel(x, y)#0
+dcgrGetPixel(x, y)#1
 dcgrHLin(x1, x2, y)#0
 dcgrVLin(y1, y2, x)#0
 dcgrBitMap(x, y, bitw, bith, bitptr)#0
