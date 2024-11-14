@@ -44,7 +44,7 @@ const resxhgr2    = $0080
 //
 // Module don't free memory
 //
-const modflagkeep = $2000
+const modflagkeep = $1000
 const modkeep     = $2000
 const modinitkeep = $4000
 //
