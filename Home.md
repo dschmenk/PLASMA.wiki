@@ -4,6 +4,10 @@ These pages are for documenting and discussing the libraries, sample code, and i
 
 PLASMA 2 has grown significantly from version 1. Follow the [Installation Guide](https://github.com/dschmenk/PLASMA/wiki/Installation-Guide) for setup.
 
+## PLASMA Video Series:
+
+https://www.youtube.com/playlist?list=PLlPKgUMQbJ79VJvZRfv1CJQf4SP2Gw3yU
+
 ## PLASMA Libraries:
 
 PLASMA has grown over a number of years and certain constructs have been developed over that time. As a result, some samples may look slightly different than others.
