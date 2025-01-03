@@ -65,7 +65,24 @@ Usage:
 
 ## Basic Options
 
-The first option to play with is the gamma setting. This setting will quickly darken and image that is too bright and washed out, or bring out the parts of the image that are too dark. The default gamma setting is 1. To darken our sample image we will use a gamma of 2:  `+DHGRRGB -G2 SAMPLES/RACECAR.PNM`
+### Gamma
+
+The first option to play with is the gamma setting. This setting will quickly darken and image that is too bright and washed out, or bring out the parts of the image that are too dark. It is a non-linear ramp useful for teasing out details. A value of 0 doesn't change the input image at all - a linear ramp. The default gamma setting is 1. To darken our sample image we will use a gamma of 2:  `+DHGRRGB -G2 SAMPLES/RACECAR.PNM`
 
 ![G2 conversion](https://github.com/dschmenk/PLASMA/blob/master/doc/rcg2-dhgr.png)
 
+### Saturation
+
+The saturation option allows for fine tuning of lightness/darkness/saturation.
+
+### Tint
+
+Tint can be used just like the tint knob on an old TV. It is in degrees. Default is 22 that was determined empirically to best match the NTSC color bars. Try setting it to 180 to create a very odd image.
+
+### Error strength
+
+Error propagation is required to create a high quality conversion of a true color image into a version of only 15 colors. Lower values have more error propagation, starting with 3. 1 and 2 are useless. Values more than 3 start to diminish the amount of error. The default of 3 is very strong and can cause some ringing around high contrast color transitions. Increasing the error will reduce these artifacts. A value of 0 will disable error propagation all together.
+
+### Raw image file
+
+Early versions of the converter dispensed with the `.PNM` file header and used just a raw file of RGB values. Many of those raw files are in the samples directory with the `.RGB` extension. To convert a raw version of our racecar: `+DHGRRG -R SAMPLES/RACECAR.RGB`
