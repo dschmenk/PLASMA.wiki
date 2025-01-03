@@ -2,7 +2,7 @@ Part of the DHGR ToolKit, DHGRRGB is the RGB image converter capable of converti
 
 First, you will find the DHGRRGB conversion tool in the `dhgr.tk/utils` directory. There are some sample images already converted into a format digestible to DHGRRGB. But, should you want to format your own image for conversion, here are the simple steps to follow:
 
-## Converting A Source Image
+## Converting a Source Image
 
 1. Download and install [The Gimp](https://www.gimp.org/) on your modern computer.
 2. Find a digital image you want to convert.
@@ -26,7 +26,38 @@ It will be scaled to:
 
 ![Scaled](https://github.com/dschmenk/PLASMA/blob/master/doc/racecar-scaled.JPG)
 
-## Importing Image into Apple
+## Importing Image into the Apple
 
 1. Import the `.PNM` image file into a ProDOS disk image. You will need at least an 800K image as the file size is larger than will fit on a 140K 5 1/4 floppy. 
 2. Use one of the many tools to place the `.PNM` image file. For this tutorial, `/PLASMA2/DHGR.TK/UTILS/SAMPLES` in the [PLASMA-2.20.po](https://github.com/dschmenk/PLASMA/blob/master/images/apple/PLASMA-2.20.po) disk image.
+
+## Converting the Image
+
+1. Boot Apple with PLASMA 2.20 environment.
+2. Navigate to the DHGR Tool Kit Utilities directory: `P DHGR.TK/UTILS`
+3. Catalog files in the samples directory: `C SAMPLES`
+4. Run converter without parameters: `+DHGRRGB` which will display the help message:
+```
+DHGR RGB converter 1.0
+Usage:
+ DHGRRGB
+  [-B#]  = Brightness: -255..255
+  [-D]   = Dump state
+  [-E#]  = Error strength: 1..255
+                           0 = no err
+  [-G#]  = Gamma: 2, 1, 0, -1, -2
+  [-M<N,C,P>]   = Match: Next, Current
+                         Previous
+  [-P<I,E,S,N>] = Phase: Ideal, Equal
+                         Simple, NTSC
+  [-R]   = Raw image file, no header
+  [-S#]  = Saturation: -255..255
+  [-T#]  = Tint: -360..360 (in degrees)
+  [-U<R,G,B>#]  = gammUt: Red, Grn, Blu
+                          -255..255
+  [-V]   = no Video output, mem only
+ IMAGEFILE [DHGRFILE]
+```
+5. Run a test conversion: `+DHGRRGB SAMPLES/RACECAR.PNM RACECAR.DHGR`
+6. Show the converted image: `+DHGRSHOW RACECAR.DHGR`
+
