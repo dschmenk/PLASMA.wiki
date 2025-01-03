@@ -29,7 +29,7 @@ It will be scaled to:
 ## Importing Image into the Apple
 
 1. Import the `.PNM` image file into a ProDOS disk image. You will need at least an 800K image as the file size is larger than will fit on a 140K 5 1/4 floppy. 
-2. Use one of the many tools to place the `.PNM` image file. For this tutorial, `/PLASMA2/DHGR.TK/UTILS/SAMPLES` in the [PLASMA-2.20.po](https://github.com/dschmenk/PLASMA/blob/master/images/apple/PLASMA-2.20.po) disk image.
+2. Use one of the many tools ([CiderPress](https://a2ciderpress.com/), [AppleCommander](https://applecommander.github.io/)) to place the `.PNM` image file. For this tutorial, `/PLASMA2/DHGR.TK/UTILS/SAMPLES` in the [PLASMA-2.20.po](https://github.com/dschmenk/PLASMA/blob/master/images/apple/PLASMA-2.20.po) disk image.
 
 ## Converting the Image
 
