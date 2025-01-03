@@ -1,10 +1,10 @@
-This is a rudimentary tool to create sprites for the DCGR library. It is run with:
+This is a rudimentary tool to create sprites for the DHGR library. It is run with:
 ```
-+dcgrspred [spritefile]
++dhgrspred [spritefile]
 ```
-with `spritefile` being the optional startup sprite file. Otherwise a blank, i.e. fully transparent, sprite is displayed on the Lo-Res graphics screen. The maximum size of the sprite that can be editied is 40x48 pixels, which just so happens to be the dimensions of the Lo-Res screen. A flashing pixel, the cursor, is displayed at the current position to edit. The cursor flashed with the current color to draw a point with. For now, drawing single pixels at a time is the only operation implemented.
+with `spritefile` being the optional startup sprite file. Otherwise a blank, i.e. fully transparent, sprite is displayed on the Lo-Res graphics screen. The maximum size of the sprite that can be edited is 40x48 pixels, which just so happens to be the dimensions of the Lo-Res screen. A flashing pixel, the cursor, is displayed at the current position to edit. The cursor flashed with the current color to draw a point with. For now, drawing single pixels at a time is the only operation implemented.
 
-The DCGR library uses the first grey value, `GREY 1 = $05` as the transparency value. On most emulators and the //gs, it will display as the darker grey, even though both greys look the same on a composite color monitor.
+The DHGR library uses the first grey value, `GREY 1 = $05` as the transparency value. On most emulators and the //gs, it will display as the darker grey, even though both greys look the same on a composite color monitor.
 
 If you move the cursor over a pixel that is the same color as the current color, the cursor may seem to disappear. Simply cycle the current color up or down to discover where the cursor is.
 
@@ -19,8 +19,8 @@ If you move the cursor over a pixel that is the same color as the current color,
 * \- = cycle current color down
 * H = flip horizontally
 * V = flip vertically
-* T = test sprite on DCGR screen (press any key to return to editor)
-* B = bounce sprite on DCGR screen (press any key to return to editor)
+* T = test sprite on DHGR screen (press any key to return to editor)
+* B = bounce sprite on DHGR screen (press any key to return to editor)
 * ESC = Escape to command line file operations
 
 ## Command Line
