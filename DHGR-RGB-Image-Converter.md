@@ -63,3 +63,9 @@ Usage:
 
 ![Default conversion](https://github.com/dschmenk/PLASMA/blob/master/doc/rcg1-dhgr.png)
 
+## Basic Options
+
+The first option to play with is the gamma setting. This setting will quickly darken and image that is too bright and washed out, or bring out the parts of the image that are too dark. A simple test with our tutorial image: `+DHGRRGB -G2 SAMPLES/RACECAR.PNM`
+
+![G2 conversion](https://github.com/dschmenk/PLASMA/blob/master/doc/rcg2-dhgr.png)
+
