@@ -58,7 +58,7 @@ Usage:
   [-V]   = no Video output, mem only
  IMAGEFILE [DHGRFILE]
 ```
-5. Run a test conversion: `+DHGRRGB SAMPLES/RACECAR.PNM RACECAR.DHGR` At this point it is worthwhile suggesting you run this with an accelerator or in an emulator at its fastest speed.
+5. Run a test conversion: `+DHGRRGB SAMPLES/RACECAR.PNM RACECAR.DHGR` At this point it is worthwhile suggesting you run this with an accelerator or in an emulator at its fastest speed. An additional speedup (~15%) involves tweaking the JIT compiler settings to include the inner conversion routine as a JIT candidate with: `+JITUNE 32 255`
 6. Show the converted image: `+DHGRSHOW RACECAR.DHGR`
 
 ![Default conversion](https://github.com/dschmenk/PLASMA/blob/master/doc/rcg1-dhgr.png)
