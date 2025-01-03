@@ -19,9 +19,11 @@ First, you will find the DHGRRGB conversion tool in the `dhgr.tk/utils` director
 13. Ensure the formatting is `Raw` when the `Export as PNM` dialog is displayed.
 
 Let's take this image:
+
 ![Original](https://github.com/dschmenk/SHR-NTSC/blob/master/images/racecar.JPG)
 
 It will be scaled to:
+
 ![Scaled](https://github.com/dschmenk/PLASMA/blob/master/doc/racecar-scaled.JPG)
 
 ## Importing Image into Apple
