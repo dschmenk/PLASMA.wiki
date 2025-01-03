@@ -27,6 +27,8 @@
 
 [DHGR SPRite EDitor](https://github.com/dschmenk/PLASMA/wiki/DHGR-SPRite-EDitor)
 
+[DHGR RGB converter](https://github.com/dschmenk/PLASMA/wiki/DHGR-RGB-Image-Converter)
+
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
 
