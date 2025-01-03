@@ -71,9 +71,9 @@ dhgrSurfMem(op, memh, memptr, memspan)#0
 dhgrMode(mode)#1
 ```
 
-**Source Code:** [`dhgrlib.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/dhgrlib.pla)
+**Source Code:** [`dhgrlib.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/dhgr.tk/libs/dhgrlib.pla)
 
-**Sample Source:** [`dhgrtest.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/dhgrtest.pla)
+**Sample Source:** [`dhgrtest.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/dhgr.tk/libs/dhgrtest.pla)
 
 ***
 
@@ -107,6 +107,6 @@ screenRead(filestr)#1
 screenWrite(filestr)#1
 ```
 
-**Source Code:** [`dhgrutils.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/libsrc/apple/dhgrutils.pla)
+**Source Code:** [`dhgrutils.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/dhgr.tk/libs/dhgrutils.pla)
 
-**Sample Source:** [`dhgrtest.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/dhgrtest.pla)
+**Sample Source:** [`dhgrtest.pla`](https://github.com/dschmenk/PLASMA/blob/master/src/dhgr.tk/libs/dhgrtest.pla)
