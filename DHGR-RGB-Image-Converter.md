@@ -63,6 +63,12 @@ Usage:
 
 ![Default conversion](https://github.com/dschmenk/PLASMA/blob/master/doc/rcg1-dhgr.png)
 
+### A note about emulators and RGB cards
+
+The Apple II was originally designed to output to NTSC TVs and monitors. It took advantage of the inherent NTSC chroma cycle to create colors through artifacting - outputting a bit stream faster than the chroma cycle frequency. Emulating this feature is hard to get right, but this algorithm employed by DHGRRGB operates on this principle to create the best image. [AppleWin](https://github.com/AppleWin/AppleWin) has one of the best emulation of a NTSC color TV and composite monitor. If you don't have access to a physical Apple II and CRT monitor, this is the next best thing. Notice the difference between the screen capture above from Virtual II and ApplwWin:
+
+![Default conversion](https://github.com/dschmenk/PLASMA/blob/master/doc/rcg1-dhgr-ntsc.png)
+ 
 ## Basic Options
 
 ### Gamma
