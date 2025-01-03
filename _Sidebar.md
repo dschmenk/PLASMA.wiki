@@ -25,7 +25,7 @@
 
 [ZIPCHIP](https://github.com/dschmenk/PLASMA/wiki/ZIPCHIP)
 
-[DCGR SPRite EDitor](https://github.com/dschmenk/PLASMA/wiki/DCGR-SPRite-EDitor)
+[HCGR SPRite EDitor](https://github.com/dschmenk/PLASMA/wiki/DHGR-SPRite-EDitor)
 
 # Libraries:
 [System Library](https://github.com/dschmenk/PLASMA/wiki/System-Library)
@@ -44,7 +44,7 @@
 
 [Long Jump](https://github.com/dschmenk/PLASMA/wiki/Long-Jump)
 
-[Double Color HiRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Double-Color-Hires-Graphics)
+[Double HiRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Double-Hires-Graphics)
 
 [HiRes Graphics](https://github.com/dschmenk/PLASMA/wiki/Hi-Res-Graphics)
 
@@ -76,7 +76,7 @@
 
 [HiRes Test](https://github.com/dschmenk/PLASMA/wiki/Hi-Res-Test)
 
-[Double Color HiRes Test](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/dcgrtest.pla)
+[Double HiRes Test](https://github.com/dschmenk/PLASMA/blob/master/src/samplesrc/dhgrtest.pla)
 
 [ROGUE](https://github.com/dschmenk/PLASMA/wiki/ROGUE)
 
