@@ -58,6 +58,8 @@ Usage:
   [-V]   = no Video output, mem only
  IMAGEFILE [DHGRFILE]
 ```
-5. Run a test conversion: `+DHGRRGB SAMPLES/RACECAR.PNM RACECAR.DHGR`
+5. Run a test conversion: `+DHGRRGB SAMPLES/RACECAR.PNM RACECAR.DHGR` At this point it is worthwhile suggesting you run this with an accelerator or in an emulator at its fastest speed.
 6. Show the converted image: `+DHGRSHOW RACECAR.DHGR`
+
+![Default conversion](https://github.com/dschmenk/PLASMA/blob/master/doc/rcg1-dhgr.png)
 
