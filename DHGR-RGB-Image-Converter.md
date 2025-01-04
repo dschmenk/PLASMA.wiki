@@ -92,3 +92,11 @@ Error propagation is required to create a high quality conversion of a true colo
 ### Raw image file
 
 Early versions of the converter dispensed with the `.PNM` file header and used just a raw file of RGB values. Many of those raw files are in the samples directory with the `.RGB` extension. To convert a raw version of our racecar: `+DHGRRG -R SAMPLES/RACECAR.RGB`
+
+## Color Matching Strategies
+
+There has been a progression in the development in DHGRRGB starting with the [SHR-NTSC TNG](https://github.com/dschmenk/SHR-NTSC) project for the IIGS. The idea is to use the actual RGB values previously generated given the limitations of the hardware, and calculate the next best match to the image pixel. What makes this algorithm different is it works at the sub-chroma cycle resolution. This is how artifact colors are generated: a pixel stream coming out of the computer faster than a chroma cycle. In the case of the IIGS, this was an inconvenient 4.57 pixels per chroma cycle using the 640 SHR mode. The DHGR mode uses a nice round 4 pixels per chroma cycle at a horizontal resolution of 560 pixels. This is where the 16 colors at the 140x192 resolution comes from(560/4 = 140). But color isn't actually generated at 140 horizontal pixels like the previous equation may lead you to believe. 
+
+The first workable strategy involved using a sliding window of the chroma cycle to provide a current color. Matching the incoming image pixel, along with an error term, to a closest.
+
+## Advanced Options
