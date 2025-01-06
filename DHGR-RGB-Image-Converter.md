@@ -93,9 +93,13 @@ The first option to play with is the gamma setting. This setting will quickly da
 
 ![G2 conversion](https://github.com/dschmenk/PLASMA/blob/master/doc/rcg2-dhgr.png)
 
+#### Brightness
+
+Each incoming image pixel can be adjusted by a constant amount. Useful for small increases or decreases in brightness across the image.
+
 #### Saturation
 
-The saturation option allows for fine tuning of lightness/darkness/saturation.
+The saturation option allows for fine tuning of lightness/darkness/saturation. This operates on the calculated chroma RGB values instead of the image RGB values.
 
 #### Tint
 
@@ -105,11 +109,19 @@ Tint can be used just like the tint knob on an old TV. It is in degrees. Default
 
 Error propagation is required to create a high quality conversion of a true color image into a version of only 15 colors. Lower values have more error propagation, starting with 3. 1 and 2 are useless. Values more than 3 start to diminish the amount of error. The default of 3 is very strong and can cause some ringing around high contrast color transitions. Increasing the error will reduce these artifacts. A value of 0 will disable error propagation all together.
 
-#### Raw image file
+#### Raw Image File
 
 Early versions of the converter dispensed with the `.PNM` file header and used just a raw file of RGB values. Many of those raw files are in the samples directory with the `.RGB` extension. To convert a raw version of our racecar: `+DHGRRG -R SAMPLES/RACECAR.RGB`
 
+#### No Video Output
 
-
-
+This doesn't display the conversion to the screen as it happens. This is useful when running DHGRRGB under the portable VM on a modern CPU - orders of magnitude faster.
+ 
 ### Advanced Options
+
+#### Mapping Color Strategy
+
+#### Phase Angles
+
+#### Color Gamut
+
