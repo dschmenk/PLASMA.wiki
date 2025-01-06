@@ -72,6 +72,7 @@ Usage:
   [-U<R,G,B>#]  = gammUt: Red, Grn, Blu
                           -255..255
   [-V]   = no Video output, mem only
+  [-W]   = Weighted distance
  IMAGEFILE [DHGRFILE]
 ```
 5. Run a test conversion: `+DHGRRGB SAMPLES/RACECAR.PNM RACECAR.DHGR` At this point it is worthwhile suggesting you run this with an accelerator or in an emulator at its fastest speed. An additional speedup (~15%) involves tweaking the JIT compiler settings to include the inner conversion routine as a JIT candidate with: `+JITUNE 32 255`
