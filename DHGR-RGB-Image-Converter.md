@@ -72,7 +72,6 @@ Usage:
   [-U<R,G,B>#]  = gammUt: Red, Grn, Blu
                           -255..255
   [-V]   = no Video output, mem only
-  [-W]   = Weighted distance
  IMAGEFILE [DHGRFILE]
 ```
 5. Run a test conversion: `+DHGRRGB SAMPLES/RACECAR.PNM RACECAR.DHGR` At this point it is worthwhile suggesting you run this with an accelerator or in an emulator at its fastest speed. An additional speedup (~15%) involves tweaking the JIT compiler settings to include the inner conversion routine as a JIT candidate with: `+JITUNE 32 255`
@@ -122,7 +121,12 @@ This doesn't display the conversion to the screen as it happens. This is useful 
 
 #### Mapping Color Strategy
 
+Use the current chroma cycle to match, the next chroma cycle to match, or default to the running tally of RGB values.
+
 #### Phase Angles
+
+Use phase angles where red, green and blue are equally spaced around the chroma wheel, at theoretically ideal angles for the Apple II, simplified angles, or default to the NTSC angles.
 
 #### Color Gamut
 
+Adjust the values of red, green or blue calculated in the chroma cycle, much like the saturation option does for all three at at time. Effectively increasing or decreasing their gamut.
