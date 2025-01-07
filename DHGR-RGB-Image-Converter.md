@@ -87,33 +87,33 @@ The Apple II was originally designed to output to NTSC TVs and monitors. It took
  
 ### Basic Options
 
-#### Gamma
+#### - Gamma
 
 The first option to play with is the gamma setting. This setting will quickly darken and image that is too bright and washed out, or bring out the parts of the image that are too dark. It is a non-linear ramp useful for teasing out details. A value of 0 doesn't change the input image at all - a linear ramp. The default gamma setting is 1. To darken our sample image we will use a gamma of 2:  `+DHGRRGB -G2 SAMPLES/RACECAR.PNM`
 
 ![G2 conversion](https://github.com/dschmenk/PLASMA/blob/master/doc/rcg2-dhgr.png)
 
-#### Brightness
+#### - Brightness
 
 Each incoming image pixel can be adjusted by a constant amount. Useful for small increases or decreases in brightness across the image.
 
-#### Saturation
+#### - Saturation
 
 The saturation option allows for fine tuning of lightness/darkness/saturation. This operates on the calculated chroma RGB values instead of the image RGB values.
 
-#### Tint
+#### - Tint
 
 Tint can be used just like the tint knob on an old TV. It is in degrees. Default is 22 that was determined empirically to best match the NTSC color bars. Try setting it to 180 to create a very odd image.
 
-#### Error strength
+#### - Error strength
 
 Error propagation is required to create a high quality conversion of a true color image into a version of only 15 colors. Lower values have more error propagation, starting with 3. 1 and 2 are useless. Values more than 3 start to diminish the amount of error. The default of 3 is very strong and can cause some ringing around high contrast color transitions. Increasing the error will reduce these artifacts. A value of 0 will disable error propagation all together.
 
-#### Raw Image File
+#### - Raw Image File
 
 Early versions of the converter dispensed with the `.PNM` file header and used just a raw file of RGB values. Many of those raw files are in the samples directory with the `.RGB` extension. To convert a raw version of our racecar: `+DHGRRG -R SAMPLES/RACECAR.RGB`
 
-#### No Video Output
+#### - no Video output
 
 This doesn't display the conversion to the screen as it happens. This is useful when running DHGRRGB under the portable VM on a modern CPU - orders of magnitude faster.
  
@@ -123,10 +123,10 @@ This doesn't display the conversion to the screen as it happens. This is useful 
 
 Use the current chroma cycle to match, the next chroma cycle to match, or default to the running tally of RGB values.
 
-#### Phase Angles
+#### - Phase angles
 
 Use phase angles where red, green and blue are equally spaced around the chroma wheel, at theoretically ideal angles for the Apple II, simplified angles, or default to the NTSC angles.
 
-#### Color Gamut
+#### - color gamUt
 
 Adjust the values of red, green or blue calculated in the chroma cycle, much like the saturation option does for all three at at time. Effectively increasing or decreasing their gamut.
