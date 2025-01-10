@@ -98,7 +98,7 @@ Tint can be used just like the tint knob on an old TV. It is in degrees. Default
 
 #### - Error strength
 
-Error propagation is required to create a high quality conversion of a true color image into a version of only 15 colors. Lower values have more error propagation, starting with 3. 1 and 2 are useless. Values more than 3 start to diminish the amount of error. The default of 6 is is a good start. Decreasing this values will introduce more noise and ringing around high contrast areas. Increasing the error will reduce these artifacts. A value of 0 will disable error propagation all together.
+Error propagation is required to create a high quality conversion of a true color image into a version of only 15 colors. Lower values have more error propagation, starting with 3. 1 and 2 are useless. Values more than 3 start to diminish the amount of error. The default of 4 is is a good start. Decreasing this values will introduce more noise and ringing around high contrast areas. Increasing the error will reduce these artifacts. A value of 0 will disable error propagation all together.
 
 #### - Raw Image File
 
