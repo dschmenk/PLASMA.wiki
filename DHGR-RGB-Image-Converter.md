@@ -120,7 +120,7 @@ Use phase angles where red, green and blue are equally spaced around the chroma 
 
 #### - color gamUt
 
-Adjust the values of red, green or blue calculated in the chroma cycle, much like the saturation option does for all three at at time. Effectively increasing or decreasing their gamut.
+Adjust the values of red, green or blue gamma individually: gamma[R,G,B] = gamma[R,G,B] * 128 / gamut[R.G.B]
 
 ## Color Matching Strategies
 
