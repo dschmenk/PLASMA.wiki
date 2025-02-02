@@ -133,3 +133,22 @@ The first epiphany involved increasing the summation of the four previous sub cy
 The second epiphany involved simplifying the above algorithm even more. Instead of calculating the previous cycle, all the previous sub pixels contribute to a running sum of RGB triplets. When choosing between the two current sub cycle options (0 or 1), 75% of the previous RGB sum is added to the current sub cycle RGB triplet to determine the best match. This is fast, simple, and generates even better images. I, myself, was a bit surprised how well this worked. No scaling of chroma cycle RGB values required. This is the default strategy.
 
 A third strategy is available that turns the best match algorithm around. Instead of looking at the previous chroma cycle, it looks ahead and tries to match the image RGB to the best of the 16 colors. This is a much slower process as it has to do 16 distance calculations per sub cycle pixel. Oddly, this doesn't generate images as good as I would have anticipated. I may revisit this algorithm at a later time to try and improve the results. It is available as an advanced option.
+
+Here are some notes from the source code:
+```
+  // Bit patterns and associated default NTSC colors
+  // NTSC_BLACK     = 0000
+  // NTSC_DRKBLUE   = 0001  73,  14, 116
+  // NTSC_DRKGREEN  = 0010   0, 104, 100
+  // NTSC_BROWN     = 0100  55, 113,  11
+  // NTSC_MAGENTA   = 1000 127,  23,  27
+  // NTSC_PURPLE    = 1001
+  // NTSC_MEDBLUE   = 0011
+  // NTSC_LTBLUE    = 1011
+  // NTSC_AQUA      = 0111
+  // NTSC_GREEN     = 0110
+  // NTSC_ORANGE    = 1100
+  // NTSC_PINK      = 1101
+  // NTSC_YELLOW    = 1110
+  // NTSC_WHITE     = 1111
+```
