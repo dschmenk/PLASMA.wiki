@@ -29,7 +29,8 @@ PLASMA incorporates a very basic command line shell to facilitate navigating the
 | S \<PREFIX\>                 | set System prefix*
 | +SOS \<SOS.INTERP\> [PREFIX] | launch SOS interpreter*
 | -\<SYSTEM PROGRAM\> [PARAMS] | launch SYSTEM program**
-| +\<PLASMA MODULE\> [PARAMS]  | exec PLASMA module
+| +\<PLASMA MODULE\> [PARAMS]  | launch PLASMA module
+| .\<TEXT FILE\>               | exec command line file
 ```
 [Optional parameters]
 <Required parameters>
